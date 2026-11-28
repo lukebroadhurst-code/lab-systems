@@ -24,7 +24,7 @@ type ButtonAsLink = CommonProps &
 type Props = ButtonAsButton | ButtonAsLink;
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-[4px] font-sans font-medium leading-none transition-colors duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] focus-visible:outline-2 focus-visible:outline-offset-2";
+  "inline-flex items-center justify-center gap-2 font-sans font-semibold leading-none transition-colors duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] focus-visible:outline-2 focus-visible:outline-offset-2";
 
 const sizes: Record<Size, string> = {
   md: "h-11 px-5 text-[0.95rem]",
@@ -33,7 +33,7 @@ const sizes: Record<Size, string> = {
 
 const variants: Record<Variant, string> = {
   primary:
-    "bg-ink text-paper hover:bg-graphite focus-visible:outline-ink",
+    "bg-accent text-ink hover:bg-ink hover:text-accent focus-visible:outline-ink",
   ghost:
     "bg-transparent text-ink border border-ink hover:bg-ink hover:text-paper focus-visible:outline-ink",
   inverse:

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { fraunces, inter, jetbrainsMono } from "@/lib/fonts";
+import { figtree, jetbrainsMono, leagueSpartan } from "@/lib/fonts";
 import { NavBar } from "@/components/nav-bar";
 import { Footer } from "@/components/footer";
 import "./globals.css";
@@ -31,7 +31,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${fraunces.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
+      className={`${leagueSpartan.variable} ${figtree.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-paper text-ink">
         <NavBar />

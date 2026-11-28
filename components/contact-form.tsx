@@ -134,7 +134,7 @@ export function ContactForm() {
         </button>
 
         {state === "error" && (
-          <p role="alert" className="text-[0.85rem] text-accent">
+          <p role="alert" className="text-[0.95rem] font-semibold text-ink">
             Something went wrong. Please try again or email us directly.
           </p>
         )}

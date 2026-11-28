@@ -8,9 +8,9 @@ import { Button } from "./button";
 import { cn } from "@/lib/cn";
 
 const links = [
-  { href: "/approach", label: "Approach" },
+  { href: "/approach", label: "How it works" },
+  { href: "/#pricing", label: "Pricing" },
   { href: "/work", label: "Work" },
-  { href: "/platform", label: "Platform" },
   { href: "/about", label: "About" },
 ];
 
@@ -28,10 +28,8 @@ export function NavBar() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-40 w-full transition-[background-color,border-color,backdrop-filter] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]",
-        scrolled
-          ? "bg-paper/85 backdrop-blur-md border-b border-line"
-          : "bg-transparent border-b border-transparent",
+        "sticky top-0 z-40 w-full transition-colors duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]",
+        scrolled ? "bg-fog" : "bg-paper",
       )}
     >
       <Container className="flex h-[72px] items-center justify-between">
@@ -43,7 +41,7 @@ export function NavBar() {
               <li key={l.href}>
                 <Link
                   href={l.href}
-                  className="text-[0.95rem] text-graphite hover:text-ink transition-colors duration-200"
+                  className="text-[1rem] font-semibold text-ink underline decoration-transparent decoration-2 underline-offset-[6px] hover:decoration-accent transition-colors duration-200"
                 >
                   {l.label}
                 </Link>
@@ -65,13 +63,13 @@ export function NavBar() {
           <span className="relative block h-3 w-5">
             <span
               className={cn(
-                "absolute left-0 right-0 top-0 h-px bg-ink transition-transform duration-300",
+                "absolute left-0 right-0 top-0 h-[2px] bg-ink transition-transform duration-300",
                 menuOpen && "translate-y-[6px] rotate-45",
               )}
             />
             <span
               className={cn(
-                "absolute left-0 right-0 bottom-0 h-px bg-ink transition-transform duration-300",
+                "absolute left-0 right-0 bottom-0 h-[2px] bg-ink transition-transform duration-300",
                 menuOpen && "-translate-y-[6px] -rotate-45",
               )}
             />
@@ -80,14 +78,14 @@ export function NavBar() {
       </Container>
 
       {menuOpen && (
-        <div className="md:hidden border-t border-line bg-paper">
+        <div className="md:hidden bg-fog">
           <Container className="py-6 flex flex-col gap-5">
             {links.map((l) => (
               <Link
                 key={l.href}
                 href={l.href}
                 onClick={() => setMenuOpen(false)}
-                className="text-[1.05rem] text-ink"
+                className="text-[1.25rem] font-semibold text-ink"
               >
                 {l.label}
               </Link>

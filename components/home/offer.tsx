@@ -25,7 +25,7 @@ const options = [
 
 export function Offer() {
   return (
-    <section className="section-y hairline-t bg-fog">
+    <section id="pricing" className="section-y hairline-t bg-fog scroll-mt-20">
       <Container>
         <div className="flex flex-col gap-12">
           <div className="grid gap-8 md:grid-cols-[1fr_2fr] md:gap-20 items-end">
