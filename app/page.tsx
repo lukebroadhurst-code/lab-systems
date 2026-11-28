@@ -340,7 +340,7 @@ export default function HomePage() {
       {/* FAQ */}
       <section className="mt-28 grid grid-cols-1 gap-8 md:mt-40 md:grid-cols-12 md:gap-2" aria-labelledby="faq-title">
         <div className="md:col-span-4">
-          <h2 id="faq-title" className="t-head md:sticky md:top-28">
+          <h2 id="faq-title" className="t-head">
             Fair questions
           </h2>
         </div>

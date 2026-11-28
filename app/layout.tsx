@@ -31,9 +31,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${leagueSpartan.variable} ${figtree.variable} h-full antialiased`}
+      className={`${leagueSpartan.variable} ${figtree.variable} antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-paper text-ink">
+      <body className="flex min-h-dvh flex-col bg-paper text-ink">
         <NavBar />
         <main className="flex-1">{children}</main>
         <Footer />
