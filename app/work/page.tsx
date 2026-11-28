@@ -47,10 +47,15 @@ export default function WorkPage() {
       <section className="grid grid-cols-1 gap-2 md:grid-cols-12">
         <MotionIn className="tile flex min-h-[24rem] flex-col justify-between gap-8 bg-ink text-paper md:col-span-8">
           <h1 className="t-display max-w-[12ch]">Work that&rsquo;s running</h1>
-          <p className="t-lead max-w-[44ch]">
-            One runs at the firm I work for, and the other I built for a health start-up
-            that sells to big employers. You can see both on a call.
-          </p>
+          <div className="flex flex-col gap-6">
+          <div>
+              <Button href="/contact" size="lg">Book a 30-minute call</Button>
+            </div>
+            <p className="t-lead max-w-[44ch]">
+              One runs at the firm I work for, and the other I built for a health start-up
+              that sells to big employers. You can see both on a call.
+            </p>
+          </div>
         </MotionIn>
         <MotionIn delay={0.06} className="relative min-h-[18rem] overflow-hidden md:col-span-4">
           <Image

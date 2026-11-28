@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { MotionIn } from "@/components/motion-in";
+import { Button } from "@/components/button";
 import { ContactForm } from "@/components/contact-form";
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -16,6 +17,9 @@ export default function ContactPage() {
       <MotionIn className="tile flex flex-col justify-between gap-8 bg-ink text-paper lg:col-span-5 lg:min-h-[34rem]">
         <h1 className="t-display max-w-[11ch]">Book a 30-minute call</h1>
         <div className="t-body flex flex-col gap-4">
+          <div>
+            <Button href="mailto:hello@wearelabsystems.com" size="lg">Email me</Button>
+          </div>
           <p>
             Tell me who you sell to and what a new client is worth, and I&rsquo;ll tell you
             straight whether a build will pay for itself. If you&rsquo;d rather book a £195 power

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Button } from "@/components/button";
 import { MotionIn } from "@/components/motion-in";
 import { CallList, Reply, Handover } from "@/components/board/ui-fragments";
@@ -54,16 +55,30 @@ const bring = [
 export default function ApproachPage() {
   return (
     <div className="flex flex-col gap-2 px-4 pb-4">
-      <MotionIn className="tile flex min-h-[24rem] flex-col justify-between gap-8 bg-ink text-paper">
+      <section className="grid grid-cols-1 gap-2 lg:grid-cols-12">
+      <MotionIn className="tile flex min-h-[24rem] flex-col justify-between gap-8 bg-ink text-paper lg:col-span-8">
         <h1 className="t-display max-w-[14ch]">A build, week by week</h1>
-        <p className="t-lead max-w-[48ch]">
-          Build only stops at week 6 with everything set up and handed over. Build and launch
-          carries on to week 12, so you see it working with your own person at the wheel.
-        </p>
-        <div>
-          <Button href="/contact" size="lg">Book a 30-minute call</Button>
+        <div className="flex flex-col gap-6">
+          <div>
+            <Button href="/contact" size="lg">Book a 30-minute call</Button>
+          </div>
+          <p className="t-lead max-w-[48ch]">
+            Build only stops at week 6 with everything set up and handed over. Build and launch
+            carries on to week 12, so you see it working with your own person at the wheel.
+          </p>
         </div>
       </MotionIn>
+      <MotionIn className="relative min-h-[18rem] overflow-hidden lg:col-span-4">
+        <Image
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/img/switchboard.jpg`}
+          alt="Telephone operators at a switchboard in 1945"
+          fill
+          sizes="(min-width: 1024px) 33vw, 100vw"
+          className="photo object-cover object-[30%_40%]"
+          priority
+        />
+      </MotionIn>
+      </section>
 
       {steps.map((s, i) => (
         <section key={s.title} className="grid grid-cols-1 gap-2 md:grid-cols-12" aria-labelledby={`step-${i}`}>
