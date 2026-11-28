@@ -76,10 +76,10 @@ export default function AboutPage() {
             <p className="text-[0.95rem] text-graphite">
               Direct line:{" "}
               <a
-                href="mailto:hello@labsystems.co"
+                href="mailto:hello@wearelabsystems.com"
                 className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink transition-colors"
               >
-                hello@labsystems.co
+                hello@wearelabsystems.com
               </a>
             </p>
           </div>

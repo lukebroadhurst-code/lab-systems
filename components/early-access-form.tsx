@@ -37,13 +37,13 @@ export function EarlyAccessForm({ tone = "default", className }: Props) {
       >
         Submissions open soon. In the meantime, email{" "}
         <a
-          href="mailto:hello@labsystems.co?subject=Early%20access"
+          href="mailto:hello@wearelabsystems.com?subject=Early%20access"
           className={cn(
             "underline underline-offset-4",
             inverse ? "text-paper decoration-paper/40 hover:decoration-paper" : "text-ink decoration-line hover:decoration-ink",
           )}
         >
-          hello@labsystems.co
+          hello@wearelabsystems.com
         </a>
         .
       </p>

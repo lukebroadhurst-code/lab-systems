@@ -28,10 +28,10 @@ export function Footer() {
               <span className="absolute right-0 top-1/2 h-[7px] w-[7px] -translate-y-1/2 rounded-full bg-accent" />
             </div>
             <a
-              href="mailto:hello@labsystems.co"
+              href="mailto:hello@wearelabsystems.com"
               className="text-[0.95rem] text-ink underline decoration-line underline-offset-4 hover:decoration-ink transition-colors w-fit"
             >
-              hello@labsystems.co
+              hello@wearelabsystems.com
             </a>
           </div>
 

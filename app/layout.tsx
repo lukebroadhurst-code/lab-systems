@@ -5,7 +5,7 @@ import { Footer } from "@/components/footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://labsystems.co"),
+  metadataBase: new URL("https://wearelabsystems.com"),
   title: {
     default:
       "LAB Systems | Revenue systems and AI infrastructure for the UK mid-market",

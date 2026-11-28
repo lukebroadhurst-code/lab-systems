@@ -50,10 +50,10 @@ export default function ContactPage() {
               <p className="text-[1.0625rem] leading-[1.55] text-graphite">
                 Email{" "}
                 <a
-                  href="mailto:hello@labsystems.co"
+                  href="mailto:hello@wearelabsystems.com"
                   className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink"
                 >
-                  hello@labsystems.co
+                  hello@wearelabsystems.com
                 </a>{" "}
                 with 2 or 3 times that suit you, and we&rsquo;ll confirm 1 by
                 reply.

@@ -23,7 +23,7 @@ export function ContactForm() {
         `${fd.get("prompt") ?? ""}`,
       ].join("\n"),
     );
-    window.location.href = `mailto:hello@labsystems.co?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:hello@wearelabsystems.com?subject=${subject}&body=${body}`;
     setState("done");
   }
 
@@ -34,10 +34,10 @@ export function ContactForm() {
           Your email client should have opened with the message ready to send.
           If not, write to{" "}
           <a
-            href="mailto:hello@labsystems.co"
+            href="mailto:hello@wearelabsystems.com"
             className="underline decoration-line underline-offset-4 hover:decoration-ink"
           >
-            hello@labsystems.co
+            hello@wearelabsystems.com
           </a>{" "}
           directly.
         </p>
