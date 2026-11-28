@@ -88,8 +88,8 @@ export default function PlatformPage() {
             </MotionIn>
             <MotionIn delay={0.25}>
               <p className="text-ink">
-                The platform is the productised version of the system running at
-                Rooost today.
+                The platform is the productised version of the system already
+                running in live businesses.
               </p>
             </MotionIn>
           </div>

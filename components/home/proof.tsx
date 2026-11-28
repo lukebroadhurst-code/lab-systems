@@ -23,13 +23,10 @@ export function Proof() {
             <MotionIn delay={0.05}>
               <p className="text-[1.1875rem] leading-[1.55] text-graphite">
                 Built and run by an operator who has spent years inside
-                commercial teams, not slide decks. At Rooost, a UK workforce
-                accommodation company serving construction and infrastructure
-                contractors, the system runs the whole commercial engine: paid
-                search, HubSpot pipelines, cold email and LinkedIn sequencing,
-                and AI-produced sales collateral. In 2026, 25 of the 32 deals
-                Rooost has won came through it: email, LinkedIn, paid search,
-                and the call lists and routine the calling team works from. For Matresa, a pre-launch
+                commercial teams, not slide decks. At one UK B2B firm, 25 of the 32
+                deals won in 2026 came through a sales system it built: email,
+                LinkedIn, paid search, and the call lists and routine the calling
+                team works from. For Matresa, a pre-launch
                 maternal health platform selling into enterprise HR, it built
                 the outbound infrastructure and the commercial strategy behind
                 their founding-customer motion.

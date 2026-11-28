@@ -31,11 +31,9 @@ export default function AboutPage() {
             <p>
               I build commercial engines: the outbound that books the meetings,
               the frameworks that keep every proposal and message sharp, and the
-              AI tooling trained on both. The longest-running version runs the
-              commercial engine at Rooost, a UK workforce accommodation company
-              serving construction and infrastructure contractors, where every
-              framework on this site has been tested against real buyers and
-              real deadlines. LAB Systems exists because that system kept turning
+              AI tooling trained on both. The longest-running version has been
+              running inside a UK B2B firm through 2026, tested against real
+              buyers and real deadlines. LAB Systems exists because that system kept turning
               out to be the product.
             </p>
             <p>

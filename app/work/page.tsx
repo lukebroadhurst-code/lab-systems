@@ -9,7 +9,7 @@ import { MotionItem } from "@/components/motion-item";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Case studies from LAB Systems: the commercial engines running at Rooost and Matresa. Outbound infrastructure, growth systems, and AI tooling in live businesses.",
+    "Case studies from LAB Systems: the outbound system built for Matresa.",
 };
 
 type Block = { label: string; body: string };
@@ -144,101 +144,6 @@ export default function WorkPage() {
               },
             ]}
             footer="Status. The engine went live ahead of the August 2026 launch, with capacity for 400+ emails a day once domains are fully warmed. Campaign numbers will be published here as they mature; the client's own pilot evidence, a Big Four firm reporting a 20% productivity improvement, is already doing the heavy lifting inside the sequences."
-          />
-        </Container>
-      </section>
-
-      {/* Rooost */}
-      <section className="section-y hairline-t">
-        <Container width="narrow">
-          <MotionIn>
-            <SectionLabel number="03" label="Rooost" />
-          </MotionIn>
-          <MotionIn delay={0.05}>
-            <Heading variant="h2" as="h2" className="mt-6 mb-12">
-              The commercial engine for a workforce accommodation business.
-            </Heading>
-          </MotionIn>
-
-          <CaseStudy
-            intro={[
-              {
-                label: "The client",
-                body: "Rooost is a UK workforce accommodation company serving construction and infrastructure contractors, housing the crews that build the country's major projects.",
-              },
-              {
-                label: "The brief",
-                body: "Growth ran on relationships and referrals, which works until a key person moves. The commercial engine needed to generate pipeline consistently, keep every proposal and message on-brand, and stop living in a handful of people's heads.",
-              },
-            ]}
-            system={{
-              label: "The growth system",
-              items: [
-                "Paid search feeding qualified demand into the top of the funnel",
-                "HubSpot pipelines with qualification gates, and replies routed to the team",
-                "Cold email and LinkedIn sequencing for outbound into target contractors",
-                "AI-produced sales collateral: proposals, strategy documents, and decks in Rooost's design system",
-              ],
-            }}
-            blocks={[
-              {
-                label: "The strategy layer",
-                body: "Brand voice, messaging, offer, and pricing documented so the whole commercial team works from 1 source of truth rather than from memory.",
-              },
-              {
-                label: "The detail worth stealing",
-                body: "The same frameworks that run the outbound also generate the proposals, so a first-touch email and the document that closes the deal speak in exactly one voice.",
-              },
-            ]}
-            footer="Status. The stack runs Rooost's commercial engine day to day, across paid search, pipeline, outbound, and collateral. Performance figures will be published here as they mature."
-          />
-        </Container>
-      </section>
-
-      {/* Ideal Edge */}
-      <section className="section-y hairline-t">
-        <Container width="narrow">
-          <MotionIn>
-            <SectionLabel number="04" label="Ideal Edge" />
-          </MotionIn>
-          <MotionIn delay={0.05}>
-            <Heading variant="h2" as="h2" className="mt-6 mb-12">
-              The founder stopped being the pipeline.
-            </Heading>
-          </MotionIn>
-
-          <CaseStudy
-            intro={[
-              {
-                label: "The client",
-                body: "Ideal Edge is an early-stage software company based in Leamington Spa, building a people-performance platform for UK employers. Incorporated in September 2025, it sells to HR and People leaders at firms large enough to feel attrition as a line item.",
-              },
-              {
-                label: "The brief",
-                body: "Every deal so far had arrived through the founder's network, which is the standard early-stage engine and the standard early-stage ceiling. Ideal Edge needed a repeatable route to qualified conversations before the network thinned out, a pricing architecture to convert them, and infrastructure a founding team of 2 could run without an agency on retainer.",
-              },
-            ]}
-            system={{
-              label: "The growth system",
-              items: [
-                "Prospect sourcing and enrichment through Apollo, with a verification layer before any send",
-                "Cold email on dedicated sending domains, warmed for 30 days, keeping the main brand domain clean for the deals themselves",
-                "Email-first sequences, 1 question per email, with LinkedIn outreach picking up contacts after the email sequence completes",
-                "HubSpot pipelines with explicit qualification gates, so a reply and a deal never get confused",
-                "Every reply routed into a shared Slack channel the minute it lands",
-              ],
-            }}
-            blocks={[
-              {
-                label: "The strategy layer",
-                body: "An offer and pricing architecture built around a founding-customer tier, delivered as a strategy document in Ideal Edge's own design system: segment focus, the trade (locked pricing in exchange for case-study rights and references), and the outreach hooks to open with.",
-              },
-              {
-                label: "The detail worth stealing",
-                body: "The targeting model ranks prospects by hiring velocity, read from the job ads they post themselves, because a company advertising 12 roles in a quarter is already paying for the problem Ideal Edge solves. The first email quotes the prospect's own careers page back to them.",
-              },
-            ]}
-            footer="Status. The engine is going live now, with capacity for 400+ emails a day once domains are fully warmed. Campaign numbers will be published here as they mature."
           />
         </Container>
       </section>
