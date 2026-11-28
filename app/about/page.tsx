@@ -1,90 +1,71 @@
 import type { Metadata } from "next";
-import { Container } from "@/components/container";
-import { Heading } from "@/components/heading";
-import { SectionLabel } from "@/components/section-label";
+import Image from "next/image";
+import { Button } from "@/components/button";
 import { MotionIn } from "@/components/motion-in";
+
+const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
   title: "About",
-  description:
-    "A short note from the founder. Why LAB Systems exists, what came before, and what's next.",
+  description: "Luke Broadhurst builds sales systems for one UK B2B firm at a time, from Leamington Spa.",
 };
 
 export default function AboutPage() {
   return (
-    <section className="section-y">
-      <Container width="narrow">
-        <MotionIn>
-          <SectionLabel number="01" label="About" />
-        </MotionIn>
+    <div className="grid grid-cols-1 gap-2 px-3 pb-3 md:grid-cols-12 md:px-4">
+      <MotionIn className="tile flex min-h-[30rem] flex-col justify-between gap-10 bg-ink text-paper md:col-span-7">
+        <h1 className="t-display max-w-[11ch]">One person, one client</h1>
+        <p className="t-lead max-w-[40ch]">
+          I&rsquo;m Luke Broadhurst, and LAB Systems is me. I build the sales system for one
+          firm at a time, from Leamington Spa.
+        </p>
+      </MotionIn>
+      <MotionIn delay={0.06} className="relative min-h-[20rem] overflow-hidden md:col-span-5">
+        <Image
+          src={`${base}/img/leamington-parade.jpg`}
+          alt="The Parade in Royal Leamington Spa"
+          fill
+          sizes="(min-width: 768px) 42vw, 100vw"
+          className="photo object-cover"
+          priority
+        />
+      </MotionIn>
 
-        <MotionIn delay={0.05}>
-          <Heading variant="h1" as="h1" className="mt-6">
-            A short note
-            <br />
-            from the <em className="italic">founder.</em>
-          </Heading>
-        </MotionIn>
-
-        <MotionIn delay={0.1}>
-          <div className="mt-12 flex flex-col gap-6 text-[1.1875rem] leading-[1.55] text-graphite max-w-[68ch]">
-            <p>
-              I build commercial engines: the outbound that books the meetings,
-              the frameworks that keep every proposal and message sharp, and the
-              AI tooling trained on both. The longest-running version runs the
-              commercial engine at Rooost, a UK workforce accommodation company
-              serving construction and infrastructure contractors, where every
-              framework on this site has been tested against real buyers and
-              real deadlines. LAB Systems exists because that system kept turning
-              out to be the product.
-            </p>
-            <p>
-              The conviction comes from range. I spent more than a decade
-              building brands of my own in music and events, where an audience
-              tells you within about 8 seconds whether the voice is true, before
-              turning that instinct commercial: paid search, CRM architecture,
-              cold outbound, pricing, and pitch rooms across construction,
-              infrastructure, recruitment, and logistics. The same stack now
-              runs for more than 1 business, including Matresa, the pre-launch
-              commercial engine of a maternal health platform selling into
-              enterprise HR. When we document how your business sells,
-              it&rsquo;s a practitioner doing the documenting rather than a
-              strategist who last shipped anything in 2019.
-            </p>
-            <p>
-              The practice comes first: a small number of deep engagements where
-              the frameworks, the growth systems, and the AI infrastructure get
-              built side by side. Through 2026 the work productises into the
-              platform, the same system offered as a subscription. If you want
-              to know whether any of this works before you commit to a call, ask
-              me to show you a live one.
-            </p>
-          </div>
-        </MotionIn>
-
-        <MotionIn delay={0.15}>
-          <div className="mt-12">
-            <p className="font-serif text-[1.25rem] leading-tight text-ink">
-              Luke Broadhurst
-            </p>
-            <p className="text-[0.95rem] text-graphite">Founder, LAB Systems</p>
-          </div>
-        </MotionIn>
-
-        <MotionIn delay={0.2}>
-          <div className="mt-12 hairline-t pt-8">
-            <p className="text-[0.95rem] text-graphite">
-              Direct line:{" "}
-              <a
-                href="mailto:hello@wearelabsystems.com"
-                className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink transition-colors"
-              >
-                hello@wearelabsystems.com
-              </a>
-            </p>
-          </div>
-        </MotionIn>
-      </Container>
-    </section>
+      <MotionIn className="tile flex flex-col gap-6 bg-fog md:col-span-7">
+        <h2 className="t-head">How I got here</h2>
+        <div className="t-body flex max-w-[62ch] flex-col gap-5">
+          <p>
+            I spent more than ten years building my own names in music and events, where a
+            crowd lets you know very quickly whether you&rsquo;ve got it right. When I moved into
+            sales and marketing I took that with me, and I&rsquo;ve since worked on paid search,
+            CRMs, cold outreach, pricing and pitches for firms in construction,
+            infrastructure, recruitment and logistics.
+          </p>
+          <p>
+            The system I&rsquo;m proudest of runs at Rooost, a workforce accommodation company
+            in Leamington Spa, where I built the email, LinkedIn, paid search and the call
+            lists their calling team works from. It sits behind 25 of the 32 deals they won in
+            2026, and LAB Systems exists because other firms kept asking me to build them the
+            same thing.
+          </p>
+          <p>
+            I keep it to one client at a time so that whoever hires me gets all of my
+            attention, and I don&rsquo;t take on firms that compete with Rooost.
+          </p>
+        </div>
+      </MotionIn>
+      <MotionIn delay={0.06} className="tile flex flex-col justify-between gap-6 bg-accent md:col-span-5">
+        <h2 className="t-head">Want to see one running?</h2>
+        <p className="t-body max-w-[44ch]">
+          Book a call and I&rsquo;ll show you a live system, so you can judge it for yourself
+          before you spend anything.
+        </p>
+        <div>
+          <Button href="/contact" variant="dark" size="lg">
+            Book a 30-minute call
+          </Button>
+        </div>
+      </MotionIn>
+    </div>
   );
 }

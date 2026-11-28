@@ -1,92 +1,50 @@
 import type { Metadata } from "next";
-import { Container } from "@/components/container";
-import { Heading } from "@/components/heading";
-import { SectionLabel } from "@/components/section-label";
+import Image from "next/image";
 import { MotionIn } from "@/components/motion-in";
 import { ContactForm } from "@/components/contact-form";
-import { CornerTicks } from "@/components/corner-ticks";
+
+const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
-  title: "Contact",
-  description:
-    "Book a 30-minute discovery call. We listen to where your teams are stuck, take a view on whether the engagement model fits, and tell you straight if it doesn't.",
+  title: "Book a call",
+  description: "Book a 30-minute call with Luke Broadhurst to see whether a LAB Systems build will pay for itself.",
 };
 
 export default function ContactPage() {
   return (
-    <>
-      <section className="section-y">
-        <Container width="narrow">
-          <MotionIn>
-            <SectionLabel number="01" label="Contact" />
-          </MotionIn>
-          <MotionIn delay={0.05}>
-            <Heading variant="h1" as="h1" className="mt-6">
-              Book a 30-minute
-              <br />
-              <em className="italic">discovery call.</em>
-            </Heading>
-          </MotionIn>
-          <MotionIn delay={0.1}>
-            <p className="mt-8 text-[1.1875rem] leading-[1.55] text-graphite max-w-[58ch]">
-              The call covers your situation, where the team is stuck, and
-              whether the engagement model fits what you actually need. We tell
-              you straight if it doesn&rsquo;t. No pitch, no follow-up
-              sequence.
-            </p>
-          </MotionIn>
-        </Container>
-      </section>
-
-      <section className="section-y hairline-t">
-        <Container width="narrow">
-          <MotionIn>
-            <SectionLabel number="02" label="Pick a time" />
-          </MotionIn>
-
-          <MotionIn delay={0.05}>
-            <div className="relative mt-8 border border-line bg-fog rounded-[4px] p-8 md:p-12">
-              <CornerTicks />
-              <p className="text-[1.0625rem] leading-[1.55] text-graphite">
-                Email{" "}
-                <a
-                  href="mailto:hello@wearelabsystems.com"
-                  className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink"
-                >
-                  hello@wearelabsystems.com
-                </a>{" "}
-                with 2 or 3 times that suit you, and we&rsquo;ll confirm 1 by
-                reply.
-              </p>
-            </div>
-          </MotionIn>
-        </Container>
-      </section>
-
-      <section className="section-y hairline-t">
-        <Container width="narrow">
-          <MotionIn>
-            <SectionLabel number="03" label="Or use the form" />
-          </MotionIn>
-          <MotionIn delay={0.05}>
-            <Heading variant="h2" as="h2" className="mt-6">
-              Tell us where you&rsquo;re stuck.
-            </Heading>
-          </MotionIn>
-          <MotionIn delay={0.1}>
-            <p className="mt-6 text-[1.0625rem] leading-[1.55] text-graphite max-w-[58ch]">
-              A sentence is fine. We reply within one working day from a real
-              email address, not a marketing platform.
-            </p>
-          </MotionIn>
-
-          <MotionIn delay={0.15}>
-            <div className="mt-10">
-              <ContactForm />
-            </div>
-          </MotionIn>
-        </Container>
-      </section>
-    </>
+    <div className="grid grid-cols-1 gap-2 px-3 pb-3 md:grid-cols-12 md:px-4">
+      <MotionIn className="tile flex flex-col justify-between gap-8 bg-ink text-paper md:col-span-5 md:min-h-[34rem]">
+        <h1 className="t-display max-w-[9ch]">Book a 30-minute call</h1>
+        <div className="t-body flex flex-col gap-4">
+          <p>
+            Tell me who you sell to and what a new client is worth, and I&rsquo;ll tell you
+            straight whether a build will pay for itself. If it won&rsquo;t, I&rsquo;ll say so.
+          </p>
+          <p>
+            Or email{" "}
+            <a
+              href="mailto:hello@wearelabsystems.com"
+              className="font-semibold underline decoration-accent decoration-2 underline-offset-[6px]"
+            >
+              hello@wearelabsystems.com
+            </a>{" "}
+            with two or three times that suit you, and I&rsquo;ll confirm one.
+          </p>
+        </div>
+      </MotionIn>
+      <MotionIn delay={0.06} className="tile bg-fog md:col-span-5">
+        <h2 className="t-head mb-6">Or leave a note</h2>
+        <ContactForm />
+      </MotionIn>
+      <MotionIn delay={0.1} className="relative min-h-[16rem] overflow-hidden md:col-span-2">
+        <Image
+          src={`${base}/img/switchboard.jpg`}
+          alt="Telephone operators at a switchboard in 1945"
+          fill
+          sizes="(min-width: 768px) 17vw, 100vw"
+          className="photo object-cover object-[30%_40%]"
+        />
+      </MotionIn>
+    </div>
   );
 }

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { cn } from "@/lib/cn";
 
-type Variant = "primary" | "ghost" | "inverse";
+type Variant = "primary" | "ghost" | "inverse" | "dark";
 type Size = "md" | "lg";
 
 type CommonProps = {
@@ -35,7 +35,8 @@ const variants: Record<Variant, string> = {
   primary:
     "bg-accent text-ink hover:bg-ink hover:text-accent focus-visible:outline-ink",
   ghost:
-    "bg-transparent text-ink border border-ink hover:bg-ink hover:text-paper focus-visible:outline-ink",
+    "bg-transparent text-ink border-2 border-ink hover:bg-ink hover:text-paper focus-visible:outline-ink",
+  dark: "bg-ink text-accent hover:bg-graphite focus-visible:outline-ink",
   inverse:
     "bg-paper text-ink hover:bg-fog focus-visible:outline-paper",
 };

@@ -29,13 +29,13 @@ export function ContactForm() {
 
   if (state === "done") {
     return (
-      <div className="hairline-t pt-8" role="status">
+      <div className="pt-2" role="status">
         <p className="text-[1.0625rem] text-ink">
           Your email client should have opened with the message ready to send.
           If not, write to{" "}
           <a
             href="mailto:hello@wearelabsystems.com"
-            className="underline decoration-line underline-offset-4 hover:decoration-ink"
+            className="underline decoration-accent decoration-2 underline-offset-[6px]"
           >
             hello@wearelabsystems.com
           </a>{" "}
@@ -46,7 +46,7 @@ export function ContactForm() {
   }
 
   const fieldBase =
-    "h-12 w-full rounded-[4px] border border-line bg-transparent px-4 text-[0.95rem] text-ink placeholder:text-graphite placeholder:opacity-70 focus:border-ink focus:outline-none transition-colors";
+    "h-12 w-full border-2 border-transparent bg-paper px-4 text-[1.0625rem] text-ink placeholder:text-graphite placeholder:opacity-70 focus:border-ink focus:outline-none transition-colors";
 
   return (
     <form onSubmit={onSubmit} className="flex flex-col gap-5" noValidate>
@@ -54,7 +54,7 @@ export function ContactForm() {
         <div className="flex flex-col gap-2">
           <label
             htmlFor="contact-name"
-            className="text-[0.78rem] uppercase tracking-[0.18em] text-graphite"
+            className="t-small font-semibold text-ink"
           >
             Name
           </label>
@@ -71,7 +71,7 @@ export function ContactForm() {
         <div className="flex flex-col gap-2">
           <label
             htmlFor="contact-company"
-            className="text-[0.78rem] uppercase tracking-[0.18em] text-graphite"
+            className="t-small font-semibold text-ink"
           >
             Company
           </label>
@@ -89,7 +89,7 @@ export function ContactForm() {
       <div className="flex flex-col gap-2">
         <label
           htmlFor="contact-email"
-          className="text-[0.78rem] uppercase tracking-[0.18em] text-graphite"
+          className="t-small font-semibold text-ink"
         >
           Email
         </label>
@@ -107,7 +107,7 @@ export function ContactForm() {
       <div className="flex flex-col gap-2">
         <label
           htmlFor="contact-prompt"
-          className="text-[0.78rem] uppercase tracking-[0.18em] text-graphite"
+          className="t-small font-semibold text-ink"
         >
           What&rsquo;s prompting this?
         </label>
@@ -120,7 +120,7 @@ export function ContactForm() {
             fieldBase,
             "h-auto min-h-[140px] py-3 leading-[1.55] resize-y",
           )}
-          placeholder="A sentence or two on what your teams are stuck on."
+          placeholder="Who you sell to, and what a new client is worth to you."
         />
       </div>
 
@@ -128,7 +128,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={state === "submitting"}
-          className="h-12 px-6 rounded-[4px] bg-ink text-paper text-[0.95rem] font-medium transition-colors duration-200 hover:bg-graphite disabled:opacity-60"
+          className="h-12 px-6 bg-accent text-ink text-[1rem] font-semibold transition-colors duration-200 hover:bg-ink hover:text-accent disabled:opacity-60"
         >
           {state === "submitting" ? "Sending" : "Send"}
         </button>
