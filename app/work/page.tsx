@@ -1,170 +1,104 @@
 import type { Metadata } from "next";
-import { Container } from "@/components/container";
-import { Heading } from "@/components/heading";
-import { SectionLabel } from "@/components/section-label";
+import Image from "next/image";
 import { Button } from "@/components/button";
 import { MotionIn } from "@/components/motion-in";
-import { MotionItem } from "@/components/motion-item";
+
+const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
   title: "Work",
-  description:
-    "Case studies from LAB Systems: the outbound system built for Matresa.",
+  description: "The sales systems Luke Broadhurst has built, what each firm needed and what he set up.",
 };
 
-type Block = { label: string; body: string };
-
-function CaseStudy({
-  intro,
-  blocks,
-  system,
-  footer,
-}: {
-  intro: Block[];
-  system: { label: string; items: string[] };
-  blocks: Block[];
-  footer: string;
-}) {
-  return (
-    <div className="flex flex-col gap-8">
-      {intro.map((b) => (
-        <div key={b.label} className="flex flex-col gap-2">
-          <span className="font-mono text-[0.72rem] uppercase tracking-[0.18em] text-graphite">
-            {b.label}
-          </span>
-          <p className="text-[1.0625rem] leading-[1.6] text-graphite">
-            {b.body}
-          </p>
-        </div>
-      ))}
-
-      <div className="flex flex-col gap-4">
-        <span className="font-mono text-[0.72rem] uppercase tracking-[0.18em] text-graphite">
-          {system.label}
-        </span>
-        <ul className="flex flex-col">
-          {system.items.map((item) => (
-            <MotionItem
-              key={item}
-              className="flex gap-4 py-4 hairline-t text-[1.0625rem] leading-[1.55] text-ink"
-            >
-              <span
-                aria-hidden
-                className="mt-[11px] inline-block h-px w-3 shrink-0 bg-line"
-              />
-              <span>{item}</span>
-            </MotionItem>
-          ))}
-        </ul>
-      </div>
-
-      {blocks.map((b) => (
-        <div key={b.label} className="flex flex-col gap-2">
-          <span className="font-mono text-[0.72rem] uppercase tracking-[0.18em] text-graphite">
-            {b.label}
-          </span>
-          <p className="text-[1.0625rem] leading-[1.6] text-graphite">
-            {b.body}
-          </p>
-        </div>
-      ))}
-
-      <div className="hairline-t pt-4">
-        <p className="text-[0.95rem] text-graphite">{footer}</p>
-      </div>
-    </div>
-  );
-}
+const cases = [
+  {
+    name: "My day job",
+    what: "A UK firm that sells to other businesses, where I built the sales system and still run it.",
+    problem:
+      "New work came through relationships and referrals, which is fine until the person holding them moves on. They needed new conversations every week that didn't depend on a couple of people's address books.",
+    built: [
+      "Paid search that catches firms who are already looking.",
+      "Cold email and LinkedIn aimed at firms with work starting soon.",
+      "A daily call list for the calling team, built from public tender data.",
+      "HubSpot set up so every reply and call ends up in one place.",
+    ],
+    result: "It's behind 25 of the 32 deals they've won in 2026.",
+    bg: "bg-accent",
+  },
+  {
+    name: "Matresa",
+    what: "A maternal health platform, developed with Warwick University, that sells to HR and wellbeing leaders at large UK employers.",
+    problem:
+      "Enterprise HR deals take months and the app had a launch date, so they needed to be talking to the right buyers well before go-live, with something a small founding team could keep running.",
+    built: [
+      "A target list ranked by each employer's own gender pay gap figures, so the first email could quote a number the firm had published itself.",
+      "Cold email on separate sending domains, with LinkedIn picking up after the emails.",
+      "HubSpot with two pipelines and clear rules for moving between them.",
+      "A plan for their first paying customers, written up in their own brand.",
+    ],
+    result: "It went live ahead of their August 2026 launch.",
+    bg: "bg-fog",
+  },
+];
 
 export default function WorkPage() {
   return (
-    <>
-      <section className="section-y">
-        <Container width="narrow">
-          <MotionIn>
-            <SectionLabel number="01" label="Work" />
-          </MotionIn>
-          <MotionIn delay={0.05}>
-            <Heading variant="h1" as="h1" className="mt-6">
-              The system, running in{" "}
-              <em className="italic">real businesses.</em>
-            </Heading>
-          </MotionIn>
-          <MotionIn delay={0.1}>
-            <p className="mt-8 text-[1.1875rem] leading-[1.55] text-graphite">
-              Every figure below is either the client&rsquo;s own published
-              claim or a system fact, so the page survives checking. Numbers
-              from live campaigns get published here as they mature.
+    <div className="flex flex-col gap-2 px-4 pb-4">
+      <section className="grid grid-cols-1 gap-2 md:grid-cols-12">
+        <MotionIn className="tile flex min-h-[24rem] flex-col justify-between gap-8 bg-ink text-paper md:col-span-8">
+          <h1 className="t-display max-w-[12ch]">Work that&rsquo;s running</h1>
+          <div className="flex flex-col gap-6">
+          <div>
+              <Button href="/contact" size="lg">Book a 30-minute call</Button>
+            </div>
+            <p className="t-lead max-w-[44ch]">
+              One runs at the firm I work for, and the other I built for a health start-up
+              that sells to big employers.
             </p>
-          </MotionIn>
-        </Container>
-      </section>
-
-      {/* Matresa */}
-      <section className="section-y hairline-t">
-        <Container width="narrow">
-          <MotionIn>
-            <SectionLabel number="02" label="Matresa" />
-          </MotionIn>
-          <MotionIn delay={0.05}>
-            <Heading variant="h2" as="h2" className="mt-6 mb-12">
-              An enterprise sales engine, built before the app goes live.
-            </Heading>
-          </MotionIn>
-
-          <CaseStudy
-            intro={[
-              {
-                label: "The client",
-                body: "Matresa is a clinically grounded maternal health platform, a registered Class I medical device developed with Warwick University, launching in the UK in August 2026. The platform supports mothers from pregnancy through the return to work while giving employers anonymised workforce insight, and it sells to HR, People, and Wellbeing leaders at large UK employers.",
-              },
-              {
-                label: "The brief",
-                body: "Enterprise HR deals take months, and the app had a launch date. Matresa needed qualified conversations with enterprise buyers ahead of go-live, a commercial strategy for converting them, and infrastructure a small founding team could run themselves.",
-              },
-            ]}
-            system={{
-              label: "The growth system",
-              items: [
-                "Prospect sourcing and enrichment through Apollo, with a verification layer before any send",
-                "Cold email at scale on dedicated sending domains, warmed for 30 days, keeping the main brand domain clean",
-                "Email-first sequences, 1 question per email, with LinkedIn outreach picking up contacts after the email sequence completes",
-                "HubSpot rebuilt as 2 pipelines with explicit qualification gates between them",
-                "Every reply routed into shared Slack channels the minute it lands",
-              ],
-            }}
-            blocks={[
-              {
-                label: "The strategy layer",
-                body: "A pre-launch commercial strategy, delivered as a document built in Matresa's own design system, covering the paid founding partner offer (capped at 5, traded contractually for case-study rights and references), pricing architecture, segment focus on mid-market knowledge firms, and outreach hooks drawn from the 2027 dismissal-protection reforms.",
-              },
-              {
-                label: "The detail worth stealing",
-                body: "Every UK employer with 250+ staff publishes gender pay gap data. The targeting model ranks prospects by female share of senior pay quartiles, so the first email can quote a number the prospect reported themselves.",
-              },
-            ]}
-            footer="Status. The engine went live ahead of the August 2026 launch, with capacity for 400+ emails a day once domains are fully warmed. Campaign numbers will be published here as they mature; the client's own pilot evidence, a Big Four firm reporting a 20% productivity improvement, is already doing the heavy lifting inside the sequences."
-          />
-        </Container>
-      </section>
-
-      {/* CTA */}
-      <section className="section-y hairline-t">
-        <Container width="narrow">
-          <div className="flex flex-col items-start gap-8">
-            <MotionIn>
-              <Heading variant="h2" as="h2">
-                Want an engine like these?
-              </Heading>
-            </MotionIn>
-            <MotionIn delay={0.05}>
-              <Button href="/contact" size="lg">
-                Book a 30-minute call
-              </Button>
-            </MotionIn>
           </div>
-        </Container>
+        </MotionIn>
+        <MotionIn delay={0.06} className="relative min-h-[18rem] overflow-hidden md:col-span-4">
+          <Image
+            src={`${base}/img/card-catalogue.jpg`}
+            alt="Drawers of an old card index, each with a handwritten label"
+            fill
+            sizes="(min-width: 768px) 33vw, 100vw"
+            className="photo object-cover"
+            priority
+          />
+        </MotionIn>
       </section>
-    </>
+
+      {cases.map((c) => (
+        <section key={c.name} className="grid grid-cols-1 gap-2 md:grid-cols-12" aria-labelledby={`case-${c.name}`}>
+          <MotionIn className={`tile flex flex-col justify-between gap-6 md:col-span-4 ${c.bg}`}>
+            <h2 id={`case-${c.name}`} className="t-head">
+              {c.name}
+            </h2>
+            <p className="t-body">{c.what}</p>
+          </MotionIn>
+          <MotionIn delay={0.06} className="flex flex-col gap-4 py-6 md:col-span-4 md:px-4">
+            <h3 className="t-lead font-semibold">What they needed</h3>
+            <p className="t-body">{c.problem}</p>
+            <p className="t-body font-semibold">{c.result}</p>
+          </MotionIn>
+          <MotionIn delay={0.1} className="flex flex-col gap-4 py-6 md:col-span-4 md:px-4">
+            <h3 className="t-lead font-semibold">What I built</h3>
+            <ul className="t-body flex list-disc flex-col gap-2 pl-5">
+              {c.built.map((b) => (
+                <li key={b}>{b}</li>
+              ))}
+            </ul>
+          </MotionIn>
+        </section>
+      ))}
+
+      <MotionIn className="tile flex flex-col items-start gap-6 bg-accent md:flex-row md:items-center md:justify-between">
+        <h2 className="t-head max-w-[18ch]">Want yours built next?</h2>
+        <Button href="/contact" variant="dark" size="lg">
+          Book a 30-minute call
+        </Button>
+      </MotionIn>
+    </div>
   );
 }

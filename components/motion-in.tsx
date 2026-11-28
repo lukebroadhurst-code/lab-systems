@@ -1,23 +1,9 @@
-"use client";
-
-import { useReveal } from "@/lib/use-reveal";
-import { cn } from "@/lib/cn";
-
+// Was a fade-and-rise on scroll. Fading sections in on scroll is one of the
+// best-known signs of a generated site, so content is simply there now.
 type Props = React.HTMLAttributes<HTMLDivElement> & {
   delay?: number;
 };
 
-export function MotionIn({ delay = 0, className, style, children, ...rest }: Props) {
-  const { ref, revealed } = useReveal<HTMLDivElement>();
-
-  return (
-    <div
-      ref={ref}
-      className={cn("motion-reveal", revealed && "motion-revealed", className)}
-      style={{ ...style, transitionDelay: revealed ? `${delay}s` : undefined }}
-      {...rest}
-    >
-      {children}
-    </div>
-  );
+export function MotionIn({ delay: _delay, children, ...rest }: Props) {
+  return <div {...rest}>{children}</div>;
 }

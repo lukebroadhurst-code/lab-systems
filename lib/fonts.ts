@@ -1,20 +1,15 @@
-import { Fraunces, Inter, JetBrains_Mono } from "next/font/google";
+import { Figtree, League_Spartan } from "next/font/google";
 
-export const fraunces = Fraunces({
-  variable: "--font-serif-display",
+export const leagueSpartan = League_Spartan({
+  variable: "--font-display",
   subsets: ["latin"],
-  display: "swap",
-  axes: ["opsz"],
-});
-
-export const inter = Inter({
-  variable: "--font-sans-inter",
-  subsets: ["latin"],
+  weight: ["700"],
   display: "swap",
 });
 
-export const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-mono-jetbrains",
+export const figtree = Figtree({
+  variable: "--font-text",
   subsets: ["latin"],
+  weight: ["400", "600"],
   display: "swap",
 });
