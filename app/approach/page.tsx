@@ -65,7 +65,7 @@ export default function ApproachPage() {
           </MotionIn>
           <MotionIn delay={0.1}>
             <p className="mt-8 text-[1.1875rem] leading-[1.55] text-graphite">
-              Engagements run for 11 to 14 weeks end to end. The first half is
+              Engagements run for 12 weeks end to end. The first half is
               thinking work. The second half is building. They are not
               sequential phases handed between teams. The same group of people
               who interview your leadership write the prompts the AI uses six
@@ -186,15 +186,17 @@ export default function ApproachPage() {
           </MotionIn>
           <MotionIn delay={0.05}>
             <Heading variant="h2" as="h2" className="mt-6">
-              Priced by scope, not by hour.
+              3 fixed prices.
             </Heading>
           </MotionIn>
           <MotionIn delay={0.1}>
             <p className="mt-8 text-[1.1875rem] leading-[1.55] text-graphite">
-              Engagements typically range from £15,000 to £60,000 depending on
-              scope. Optional ongoing support is priced separately, by month or
-              by retainer, agreed at the end of the engagement once we know what
-              the team actually needs.
+              A scoping session is £500, counted towards either build. Build
+              only is £4,500: we set up the list, the CRM and the outreach, then
+              hand it over. Build and launch is £10,000: we also run the first
+              campaign with you for 4 weeks and train your person until they run
+              it alone. Payment is 40% to start, 30% when the build is approved
+              and 30% once your person has run it alone for 2 weeks. No retainer.
             </p>
           </MotionIn>
         </Container>

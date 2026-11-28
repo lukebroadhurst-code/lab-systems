@@ -27,7 +27,8 @@ export function Proof() {
                 accommodation company serving construction and infrastructure
                 contractors, the system runs the whole commercial engine: paid
                 search, HubSpot pipelines, cold email and LinkedIn sequencing,
-                and AI-produced sales collateral. For Matresa, a pre-launch
+                and AI-produced sales collateral. In 2026, the channels it built
+                are on the source of 16 of the 32 deals Rooost has won. For Matresa, a pre-launch
                 maternal health platform selling into enterprise HR, it built
                 the outbound infrastructure and the commercial strategy behind
                 their founding-customer motion.

@@ -50,7 +50,7 @@ export function ApproachTeaser() {
             </MotionIn>
             <MotionIn delay={0.05}>
               <p className="text-[1.1875rem] leading-[1.55] text-graphite max-w-[46ch]">
-                Engagements run for 11 to 14 weeks. We work alongside your
+                Engagements run for 12 weeks. We work alongside your
                 leadership and the teams who will use the system every day, so
                 the frameworks reflect how your business actually operates and
                 the infrastructure fits how your people actually work.

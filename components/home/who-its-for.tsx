@@ -6,7 +6,6 @@ import { MotionIn } from "@/components/motion-in";
 const bestFit = [
   "Recruitment & Staffing",
   "Property & Real Estate",
-  "Construction & Trades",
   "Logistics & Distribution",
   "Manufacturing & Wholesale",
 ];
@@ -66,7 +65,7 @@ export function WhoItsFor() {
             </MotionIn>
             <MotionIn>
               <Heading variant="h2" className="max-w-[22ch]">
-                Built for operators in industries with substance.
+                Built for B2B firms where one client is worth £20,000 or more.
               </Heading>
             </MotionIn>
           </div>

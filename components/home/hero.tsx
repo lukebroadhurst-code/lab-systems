@@ -77,10 +77,10 @@ export function Hero() {
 
           <MotionIn delay={0.1}>
             <p className="text-[1.1875rem] leading-[1.55] text-graphite max-w-[60ch]">
-              Outbound that books qualified meetings, playbooks that keep every
-              proposal and message sharp, and AI trained on both. LAB Systems
-              builds the commercial engine of a growing company, with your team,
-              in 11 to 14 weeks, then hands it over.
+              A working way to win new clients: the right list, outreach in
+              your voice, a CRM that tracks every reply. We build it, run the
+              first campaign with you, and hand it to your own person. 12 weeks,
+              fixed fee, one client at a time.
             </p>
           </MotionIn>
 
@@ -98,7 +98,7 @@ export function Hero() {
           <MotionIn delay={0.2}>
             <div className="hairline-t pt-4">
               <p className="text-[0.95rem] text-graphite">
-                For UK companies, from seed-funded startups to 500-person teams.
+                For UK B2B firms of 10 to 50 people, where one new client is worth £20,000 or more.
               </p>
             </div>
           </MotionIn>

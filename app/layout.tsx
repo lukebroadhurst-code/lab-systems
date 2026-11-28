@@ -12,12 +12,12 @@ export const metadata: Metadata = {
     template: "%s, LAB Systems",
   },
   description:
-    "Outbound engines, sales and brand frameworks, and custom AI tooling for UK companies, from seed-funded startups to 500-person teams. Built with your team in 11 to 14 weeks, then handed over.",
+    "A working way to win new clients for UK B2B firms: built in your CRM, run with you for the first campaign, then handed to your own person. 12 weeks, fixed fee, one client at a time.",
   openGraph: {
     title:
       "LAB Systems | Revenue systems and AI infrastructure for the UK mid-market",
     description:
-      "Outbound engines, sales and brand frameworks, and custom AI tooling for UK companies, from seed-funded startups to 500-person teams. Built with your team in 11 to 14 weeks, then handed over.",
+      "A working way to win new clients for UK B2B firms: built in your CRM, run with you for the first campaign, then handed to your own person. 12 weeks, fixed fee, one client at a time.",
     type: "website",
     locale: "en_GB",
   },

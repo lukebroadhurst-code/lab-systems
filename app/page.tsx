@@ -7,7 +7,7 @@ import { EngineViz } from "@/components/home/engine-viz";
 import { Proof } from "@/components/home/proof";
 import { Impact } from "@/components/home/impact";
 import { ApproachTeaser } from "@/components/home/approach-teaser";
-import { PlatformTeaser } from "@/components/home/platform-teaser";
+import { Offer } from "@/components/home/offer";
 import { WhoItsFor } from "@/components/home/who-its-for";
 import { ClosingCta } from "@/components/home/closing-cta";
 
@@ -23,7 +23,7 @@ export default function HomePage() {
       <Proof />
       <Impact />
       <ApproachTeaser />
-      <PlatformTeaser />
+      <Offer />
       <WhoItsFor />
       <ClosingCta />
     </>
