@@ -14,33 +14,28 @@ const steps = [
     title: "The scoping session",
     when: "Before we start",
     text: "We spend 90 minutes on who you sell to, what a good client looks like and which tools you already have. You leave with a written plan and a fixed price, and the £500 counts towards the build if you go ahead.",
-    bg: "bg-fog",
   },
   {
     title: "The list and the CRM",
     when: "Weeks 1 to 3",
     text: "I find the 300 to 500 people you should be talking to and check every one before it goes in. Then I set up your CRM with the stages you actually sell through, so a reply, a call and a deal each have a place to go.",
-    bg: "bg-fog",
     ui: <CallList />,
   },
   {
     title: "The words",
     when: "Weeks 4 to 6",
     text: "Before I write a word I listen to a few of your calls, because the way you explain what you do on the phone is nearly always better than anything on your website. You sign off every message before it goes out.",
-    bg: "bg-fog",
   },
   {
     title: "Going live together",
     when: "Weeks 7 to 10",
     text: "On Build and launch we switch it on together. I read every reply and sit in on calls, and when something isn't landing we change it while it's running.",
-    bg: "bg-accent",
     ui: <Reply />,
   },
   {
     title: "Handing it over",
     when: "Weeks 11 and 12",
     text: "Your person runs it on their own for two weeks while I keep an eye on it. You keep a written running guide and a recorded walkthrough, and the last 30% of the fee is only due once they've done it.",
-    bg: "bg-ink text-paper",
     ui: <Handover />,
   },
 ];
@@ -81,9 +76,9 @@ export default function ApproachPage() {
       </section>
 
       {steps.map((s, i) => (
-        <section key={s.title} className="grid grid-cols-1 gap-2 md:grid-cols-12" aria-labelledby={`step-${i}`}>
-          <MotionIn className={`tile flex flex-col justify-between gap-6 ${s.ui ? "md:col-span-7" : "md:col-span-12"} ${s.bg}`}>
-            <h2 id={`step-${i}`} className="t-head">
+        <section key={s.title} className="mt-10 grid grid-cols-1 gap-2 md:grid-cols-12" aria-labelledby={`step-${i}`}>
+          <MotionIn className={`flex flex-col justify-center gap-4 py-8 lg:px-12 ${s.ui ? "md:col-span-7" : "md:col-span-12"}`}>
+            <h2 id={`step-${i}`} className="t-head max-w-[18ch]">
               {s.title}
             </h2>
             <p className="t-body max-w-[60ch]">
@@ -98,7 +93,7 @@ export default function ApproachPage() {
         </section>
       ))}
 
-      <section className="grid grid-cols-1 gap-2 md:grid-cols-12" aria-labelledby="bring-title">
+      <section className="mt-24 grid grid-cols-1 gap-2 md:grid-cols-12" aria-labelledby="bring-title">
         <MotionIn className="tile flex flex-col gap-6 bg-fog md:col-span-7">
           <h2 id="bring-title" className="t-head">
             What you&rsquo;ll need to bring

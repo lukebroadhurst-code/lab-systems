@@ -92,17 +92,17 @@ const faqs = [
 export default function HomePage() {
   return (
     <div className="px-4 pb-4">
-      {/* First screen: the board */}
-      <section className="grid grid-cols-1 gap-2 md:grid-cols-2 lg:grid-cols-12" aria-labelledby="hero-title">
-        <MotionIn className="tile flex flex-col justify-between gap-10 bg-ink text-paper md:col-span-2 lg:col-span-7 lg:row-span-2 lg:min-h-[38rem]">
-          <h1 id="hero-title" className="t-display max-w-[15ch]">
+      {/* First screen: one message, one picture */}
+      <section className="grid grid-cols-1 gap-2 bg-ink text-paper lg:grid-cols-12" aria-labelledby="hero-title">
+        <div className="tile flex flex-col justify-between gap-12 lg:col-span-7 lg:min-h-[40rem] lg:p-12">
+          <h1 id="hero-title" className="t-display max-w-[13ch]">
             We build how you win clients
           </h1>
-          <div className="flex flex-col gap-6">
-            <p className="t-lead max-w-[38ch]">
-              For UK firms of 10 to 50 people who sell to other businesses. I build the
-              system that finds your next clients and run the first campaign alongside you,
-              then hand it to someone on your team so it keeps going after I&rsquo;ve left.
+          <div className="flex flex-col gap-8">
+            <p className="t-lead max-w-[36ch]">
+              For UK firms of 10 to 50 people who sell to other businesses. I build the system
+              that finds your next clients and run the first campaign with you, then hand it to
+              someone on your team so it keeps going after I&rsquo;ve left.
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
               <Button href="/contact" size="lg">
@@ -113,69 +113,46 @@ export default function HomePage() {
               </a>
             </div>
           </div>
-        </MotionIn>
-
-        <MotionIn delay={0.06} className="tile flex flex-col justify-between gap-6 bg-accent md:order-last md:col-span-2 lg:order-none lg:col-span-5">
-          <h2 className="t-head">25 of 32</h2>
-          <div className="grid grid-cols-8 gap-1.5" role="img" aria-label="32 squares, 25 filled: 25 of the 32 deals won in 2026">
-            {won.map((w, i) => (
-              <span key={i} className={w ? "won aspect-square bg-ink" : "aspect-square bg-ink/15"} style={w ? { animationDelay: `${300 + i * 45}ms` } : undefined} />
-            ))}
-          </div>
-          <p className="t-body max-w-[42ch]">
-            Of the 32 deals won this year at the firm where I built and run the sales
-            system, 25 came through it.
-          </p>
-        </MotionIn>
-
-        <MotionIn delay={0.1} className="relative min-h-[16rem] overflow-hidden bg-fog lg:col-span-2">
+        </div>
+        <div className="relative min-h-[18rem] overflow-hidden lg:col-span-5">
           <Image
             src={`${base}/img/switchboard.jpg`}
             alt="Telephone operators at a switchboard in 1945"
             fill
-            sizes="(min-width: 1024px) 17vw, 50vw"
-            className="photo object-cover object-[30%_40%]"
+            sizes="(min-width: 1024px) 42vw, 100vw"
+            className="photo object-cover object-[30%_35%]"
             priority
           />
-        </MotionIn>
-
-        <MotionIn delay={0.14} className="tile flex flex-col justify-between gap-4 bg-fog lg:col-span-3">
-          <h2 className="t-head">From £4,500</h2>
-          <p className="t-body">
-            Build only is £4,500. Build and launch is £10,000, and that includes running the
-            first campaign with you. Both are fixed before we start.
-          </p>
-        </MotionIn>
+        </div>
       </section>
 
-      {/* The live thing and the list */}
-      <section className="mt-2 grid grid-cols-1 gap-2 md:grid-cols-12" aria-label="What a client is worth">
-        <MotionIn delay={0.06} className="relative min-h-[18rem] overflow-hidden md:col-span-3">
-          <Image
-            src={`${base}/img/card-catalogue.jpg`}
-            alt="Drawers of an old card index, each with a handwritten label"
-            fill
-            sizes="(min-width: 768px) 25vw, 100vw"
-            className="photo object-cover"
-          />
-        </MotionIn>
-        <MotionIn className="tile bg-fog md:col-span-5 md:min-h-[26rem]">
-          <Worth />
-        </MotionIn>
-        <MotionIn delay={0.1} className="tile flex flex-col gap-6 bg-fog md:col-span-4">
-          <h2 className="t-head">What you get</h2>
-          <ul className="t-body flex list-disc flex-col gap-3 pl-5 marker:text-ink">
-            <li>A checked list of the 300 to 500 people most likely to buy from you.</li>
-            <li>Your CRM set up with the stages you sell through, so every reply and call lands in one place.</li>
-            <li>Every email, LinkedIn message and call script written to sound like you.</li>
-            <li>A daily call list, so whoever picks up the phone knows who to ring and why.</li>
-            <li>A written running guide and a recorded walkthrough to keep.</li>
-          </ul>
-        </MotionIn>
+      {/* Proof, on its own */}
+      <section className="mt-2 grid grid-cols-1 items-center gap-10 bg-accent px-6 py-12 lg:grid-cols-12 lg:px-12 lg:py-16" aria-labelledby="proof-title">
+        <div className="flex flex-col gap-4 lg:col-span-5">
+          <h2 id="proof-title" className="t-head">
+            25 of 32
+          </h2>
+          <p className="t-lead max-w-[30ch]">
+            deals won this year at the firm where I built the sales system came through it.
+          </p>
+        </div>
+        <div
+          className="grid grid-cols-8 gap-2 lg:col-span-6 lg:col-start-7"
+          role="img"
+          aria-label="32 squares, 25 filled: 25 of the 32 deals won in 2026"
+        >
+          {won.map((w, i) => (
+            <span
+              key={i}
+              className={w ? "won aspect-square bg-ink" : "aspect-square bg-ink/15"}
+              style={w ? { animationDelay: `${300 + i * 45}ms` } : undefined}
+            />
+          ))}
+        </div>
       </section>
 
       {/* How it works: tiles that grow */}
-      <section className="mt-28 md:mt-40" aria-labelledby="how-title">
+      <section className="mt-32 md:mt-48" aria-labelledby="how-title">
         <div className="grid grid-cols-1 items-end gap-2 md:grid-cols-12">
           <MotionIn className="md:col-span-7 md:self-start md:pb-10">
             <h2 id="how-title" className="t-head max-w-[16ch]">
@@ -199,48 +176,61 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="mt-28 grid grid-cols-1 gap-2 md:mt-40 md:grid-cols-12" aria-labelledby="work-title">
-        <MotionIn className="flex flex-col justify-end gap-6 py-6 md:col-span-5 md:pr-10">
-          <h2 id="work-title" className="t-head max-w-[14ch]">
+      {/* What you get, and what a client is worth */}
+      <section className="mt-32 grid grid-cols-1 gap-12 md:mt-48 lg:grid-cols-12 lg:gap-2" aria-labelledby="get-title">
+        <div className="flex flex-col gap-8 lg:col-span-6 lg:pr-16">
+          <h2 id="get-title" className="t-head">
+            What you get
+          </h2>
+          <ul className="t-body flex list-disc flex-col gap-4 pl-5 marker:text-ink">
+            <li>A checked list of the 300 to 500 people most likely to buy from you.</li>
+            <li>Your CRM set up around how you sell, so every reply and call lands in one place.</li>
+            <li>Every email, LinkedIn message and call script written to sound like you.</li>
+            <li>A daily call list, so whoever picks up the phone knows who to ring and why.</li>
+            <li>A written running guide and a recorded walkthrough to keep.</li>
+          </ul>
+          <p className="t-body max-w-[52ch]">
+            Build only costs £4,500. Build and launch is £10,000 and includes running the first
+            campaign with you. Both prices are fixed before we start.
+          </p>
+        </div>
+        <div className="tile bg-fog lg:col-span-6 lg:p-12">
+          <Worth />
+        </div>
+      </section>
+
+      {/* Proof in more detail */}
+      <section className="mt-32 md:mt-48" aria-labelledby="work-title">
+        <div className="mb-10 flex flex-col gap-4">
+          <h2 id="work-title" className="t-head">
             Two systems running now
           </h2>
-          <p className="t-body max-w-[46ch]">
+          <p className="t-body max-w-[56ch]">
             I&rsquo;d rather show you one working than describe it, so the first call usually
             ends with me sharing my screen.
           </p>
-        </MotionIn>
-        <MotionIn className="tile flex flex-col justify-between gap-4 bg-fog md:col-span-4">
-          <h3 className="t-head">My day job</h3>
-          <p className="t-body">
-            At the B2B firm where I work, I built the email, LinkedIn and paid search and the
-            call lists the calling team works from. It&rsquo;s behind 25 of the 32 deals they&rsquo;ve
-            won in 2026.
-          </p>
-        </MotionIn>
-        <MotionIn className="tile flex flex-col justify-between gap-4 bg-fog md:col-span-3">
-          <h3 className="t-head">Matresa</h3>
-          <p className="t-body">
-            A maternal health platform selling to HR teams at big employers. I built their
-            outbound and the plan for winning their first paying customers.
-          </p>
-        </MotionIn>
-        <MotionIn className="relative min-h-[16rem] overflow-hidden md:col-span-12 md:min-h-[24rem]">
-          <Image
-            src={`${base}/img/leamington-parade.jpg`}
-            alt="The Parade in Royal Leamington Spa"
-            fill
-            sizes="100vw"
-            className="photo object-cover object-[50%_60%]"
-          />
-          <p className="absolute bottom-0 left-0 bg-ink px-4 py-2 t-small text-paper">
-            Based in Leamington Spa
-          </p>
-        </MotionIn>
+        </div>
+        <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
+          <div className="tile flex flex-col gap-4 bg-fog lg:p-12">
+            <h3 className="t-lead font-semibold">My day job</h3>
+            <p className="t-body max-w-[52ch]">
+              At the B2B firm where I work, I built the email, LinkedIn and paid search and the
+              call lists the calling team works from. It&rsquo;s behind 25 of the 32 deals
+              they&rsquo;ve won in 2026.
+            </p>
+          </div>
+          <div className="tile flex flex-col gap-4 bg-fog lg:p-12">
+            <h3 className="t-lead font-semibold">Matresa</h3>
+            <p className="t-body max-w-[52ch]">
+              A maternal health platform selling to HR teams at big employers. I built their
+              outbound and the plan for winning their first paying customers.
+            </p>
+          </div>
+        </div>
       </section>
 
       {/* Pricing */}
-      <section id="pricing" className="mt-28 scroll-mt-24 md:mt-40" aria-labelledby="pricing-title">
+      <section id="pricing" className="mt-32 scroll-mt-24 md:mt-48" aria-labelledby="pricing-title">
         <MotionIn>
           <h2 id="pricing-title" className="t-head mb-8">
             What it costs
@@ -338,7 +328,7 @@ export default function HomePage() {
       </section>
 
       {/* FAQ */}
-      <section className="mt-28 grid grid-cols-1 gap-8 md:mt-40 md:grid-cols-12 md:gap-2" aria-labelledby="faq-title">
+      <section className="mt-32 grid grid-cols-1 gap-8 md:mt-48 md:grid-cols-12 md:gap-2" aria-labelledby="faq-title">
         <div className="md:col-span-4">
           <h2 id="faq-title" className="t-head">
             Fair questions
@@ -361,9 +351,8 @@ export default function HomePage() {
       </section>
 
       {/* Close */}
-      <section className="mt-28 grid grid-cols-1 gap-2 md:mt-40 md:grid-cols-12" aria-labelledby="cta-title">
-        <div className="hidden bg-ink md:col-span-2 md:block" />
-        <MotionIn className="tile flex min-h-[22rem] flex-col justify-center gap-6 bg-accent md:col-span-8 md:px-12">
+      <section className="mt-32 flex flex-col gap-8 bg-accent px-6 py-14 md:mt-48 lg:flex-row lg:items-end lg:justify-between lg:px-12 lg:py-20" aria-labelledby="cta-title">
+        <div className="flex flex-col gap-4">
           <h2 id="cta-title" className="t-head max-w-[18ch]">
             Start with a 30-minute call
           </h2>
@@ -371,20 +360,11 @@ export default function HomePage() {
             Tell me who you sell to and what a client is worth to you, and I&rsquo;ll tell you
             straight whether this will pay for itself.
           </p>
-          <div>
-            <Button href="/contact" variant="dark" size="lg">
-              Book a 30-minute call
-            </Button>
-          </div>
-        </MotionIn>
-        <div className="relative hidden overflow-hidden md:col-span-2 md:block">
-          <Image
-            src={`${base}/img/card-catalogue.jpg`}
-            alt=""
-            fill
-            sizes="17vw"
-            className="photo object-cover object-left"
-          />
+        </div>
+        <div>
+          <Button href="/contact" variant="dark" size="lg">
+            Book a 30-minute call
+          </Button>
         </div>
       </section>
     </div>

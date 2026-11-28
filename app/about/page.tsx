@@ -78,14 +78,17 @@ export default function AboutPage() {
         />
       </MotionIn>
 
-      {points.map((p) => (
-        <MotionIn key={p.title} className={`tile flex flex-col justify-between gap-6 ${p.bg} ${p.span}`}>
-          <h2 className="t-head max-w-[18ch]">{p.title}</h2>
-          <p className="t-body max-w-[58ch]">{p.text}</p>
-        </MotionIn>
-      ))}
+      <section className="mt-24 grid grid-cols-1 gap-x-16 gap-y-14 px-0 lg:col-span-12 lg:grid-cols-2 lg:px-12" aria-label="What my background gives you">
+        {points.map((p) => (
+          <div key={p.title} className="flex flex-col gap-4">
+            <h2 className="t-lead font-semibold">{p.title}</h2>
+            <p className="t-body max-w-[58ch]">{p.text}</p>
+          </div>
+        ))}
+      </section>
 
-      <MotionIn className="tile flex flex-col justify-between gap-8 bg-paper lg:col-span-7">
+
+      <MotionIn className="tile mt-24 flex flex-col justify-between gap-8 bg-fog lg:col-span-7 lg:p-12">
         <div className="flex flex-col gap-6">
           <h2 className="t-head">I&rsquo;m also building Kinmova</h2>
           <Image
@@ -110,7 +113,7 @@ export default function AboutPage() {
           Have a look at kinmova.app
         </a>
       </MotionIn>
-      <MotionIn className="tile mt-16 flex flex-col justify-between gap-6 bg-accent lg:mt-0 lg:col-span-5">
+      <MotionIn className="tile mt-16 flex flex-col justify-between gap-6 bg-accent lg:mt-24 lg:col-span-5 lg:p-12">
         <h2 className="t-head">Want to see one running?</h2>
         <p className="t-body max-w-[44ch]">
           Book a call and I&rsquo;ll share my screen and show you a live system, so you can
