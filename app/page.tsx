@@ -161,11 +161,11 @@ export default function HomePage() {
           </MotionIn>
           <div className="hidden md:col-span-5 md:block" />
           {stages.map((s, i) => (
-            <MotionIn key={s.name} delay={i * 0.08} className={`flex flex-col gap-4 ${s.span}`}>
-              <div className={`flex items-end justify-center overflow-hidden p-4 md:p-6 ${s.bg} ${s.height}`}>
+            <MotionIn key={s.name} delay={i * 0.08} className={`flex flex-col gap-4 md:row-span-2 md:grid md:grid-rows-subgrid md:gap-y-5 ${s.span}`}>
+              <div className={`flex items-end justify-center self-end overflow-hidden p-4 md:p-6 ${s.bg} ${s.height}`}>
                 {s.ui}
               </div>
-              <div className="flex flex-col gap-1 pr-4">
+              <div className="flex flex-col gap-1 self-start pr-4">
                 <h3 className="t-lead font-semibold">
                   {s.name}, {s.when.toLowerCase()}
                 </h3>
