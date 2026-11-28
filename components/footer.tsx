@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Wordmark } from "./wordmark";
 
 const links = [
   { href: "/approach", label: "How it works" },
@@ -16,19 +17,12 @@ const credits = [
 
 export function Footer() {
   return (
-    <footer className="mt-28 bg-ink px-4 pb-6 pt-4 text-paper md:mt-40">
-      {/* The mark, built large: four tiles, one taken */}
-      <div className="flex items-end gap-4 md:gap-8" aria-hidden>
-        <div className="grid shrink-0 grid-cols-2 gap-2">
-          <span className="block size-[clamp(3.5rem,9vw,8rem)] bg-paper" />
-          <span className="block size-[clamp(3.5rem,9vw,8rem)] bg-accent" />
-          <span className="block size-[clamp(3.5rem,9vw,8rem)] bg-paper" />
-          <span className="block size-[clamp(3.5rem,9vw,8rem)] bg-paper" />
-        </div>
-        <p className="t-display -mb-2 lowercase text-paper">lab systems</p>
+    <footer className="mt-16 bg-ink px-4 pb-6 pt-4 text-paper md:mt-24">
+      <div className="pt-8">
+        <Wordmark size="lg" tone="paper" />
       </div>
 
-      <div className="mt-14 grid grid-cols-1 gap-10 md:grid-cols-12">
+      <div className="mt-10 grid grid-cols-1 gap-10 md:grid-cols-12">
         <nav aria-label="Footer" className="md:col-span-6">
           <ul className="grid grid-cols-2 gap-x-8 gap-y-3 t-body">
             {links.map((l) => (
