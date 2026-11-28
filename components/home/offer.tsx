@@ -14,12 +14,12 @@ const options = [
   {
     name: "Build only",
     price: "£4,500",
-    detail: "The list, the CRM and the outreach, set up in your accounts and handed over with a recorded walkthrough.",
+    detail: "The list, the CRM, the email and LinkedIn outreach, and a calling routine with scripts and a daily call list, set up in your accounts and handed over with a recorded walkthrough.",
   },
   {
     name: "Build and launch",
     price: "£10,000",
-    detail: "Everything in Build only, plus 4 weeks running the first campaign with you and training your person until they run it alone.",
+    detail: "Everything in Build only, plus 4 weeks running the first campaign with you, sitting in on calls, and training your person until they run it alone.",
   },
 ];
 

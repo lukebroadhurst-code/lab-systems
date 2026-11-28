@@ -77,8 +77,8 @@ export function Hero() {
 
           <MotionIn delay={0.1}>
             <p className="text-[1.1875rem] leading-[1.55] text-graphite max-w-[60ch]">
-              A working way to win new clients: the right list, outreach in
-              your voice, a CRM that tracks every reply. We build it, run the
+              A working way to win new clients: the right list, emails and
+              calls in your voice, a CRM that tracks every conversation. We build it, run the
               first campaign with you, and hand it to your own person. 12 weeks,
               fixed fee, one client at a time.
             </p>

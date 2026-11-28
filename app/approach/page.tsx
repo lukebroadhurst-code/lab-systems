@@ -192,8 +192,8 @@ export default function ApproachPage() {
           <MotionIn delay={0.1}>
             <p className="mt-8 text-[1.1875rem] leading-[1.55] text-graphite">
               A scoping session is £500, counted towards either build. Build
-              only is £4,500: we set up the list, the CRM and the outreach, then
-              hand it over. Build and launch is £10,000: we also run the first
+              only is £4,500: we set up the list, the CRM, the outreach and a
+              calling routine, then hand it over. Build and launch is £10,000: we also run the first
               campaign with you for 4 weeks and train your person until they run
               it alone. Payment is 40% to start, 30% when the build is approved
               and 30% once your person has run it alone for 2 weeks. No retainer.

@@ -4,8 +4,8 @@ import { SectionLabel } from "@/components/section-label";
 import { MotionIn } from "@/components/motion-in";
 
 const stats = [
-  { value: "16", label: "deals won at Rooost in 2026 through outbound channels this system built", on: 4 },
-  { value: "11 days", label: "median from a new deal to a signed one on those channels", on: 3 },
+  { value: "25 of 32", label: "deals won at Rooost in 2026 came through the sales system it runs on", on: 4 },
+  { value: "16 days", label: "median from a new deal to a signed one", on: 3 },
   {
     value: "12 weeks",
     label: "from scoping to your own person running it",
