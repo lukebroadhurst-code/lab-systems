@@ -25,13 +25,13 @@ const steps = [
   {
     title: "The words",
     when: "Weeks 4 to 6",
-    text: "I write the emails, LinkedIn messages and call scripts after listening to how you and your team talk to customers, and you sign them off before anything is sent.",
+    text: "Before I write a word I listen to a few of your calls, because the way you explain what you do on the phone is nearly always better than anything on your website. You sign off every message before it goes out.",
     bg: "bg-fog",
   },
   {
     title: "Going live together",
     when: "Weeks 7 to 10",
-    text: "On Build and launch we switch it on together. I read every reply, sit in on calls, and change whatever isn't landing while it's running, so you see it working before it's handed over.",
+    text: "On Build and launch we switch it on together. I read every reply and sit in on calls, and when something isn't landing we change it while it's running.",
     bg: "bg-accent",
     ui: <Reply />,
   },
@@ -53,25 +53,27 @@ const bring = [
 
 export default function ApproachPage() {
   return (
-    <div className="flex flex-col gap-2 px-3 pb-3 md:px-4">
+    <div className="flex flex-col gap-2 px-4 pb-4">
       <MotionIn className="tile flex min-h-[24rem] flex-col justify-between gap-8 bg-ink text-paper">
-        <h1 className="t-display max-w-[14ch]">How a build runs, week by week</h1>
+        <h1 className="t-display max-w-[14ch]">A build, week by week</h1>
         <p className="t-lead max-w-[48ch]">
           Build only stops at week 6 with everything set up and handed over. Build and launch
           carries on to week 12, so you see it working with your own person at the wheel.
         </p>
+        <div>
+          <Button href="/contact" size="lg">Book a 30-minute call</Button>
+        </div>
       </MotionIn>
 
       {steps.map((s, i) => (
         <section key={s.title} className="grid grid-cols-1 gap-2 md:grid-cols-12" aria-labelledby={`step-${i}`}>
           <MotionIn className={`tile flex flex-col justify-between gap-6 ${s.ui ? "md:col-span-7" : "md:col-span-12"} ${s.bg}`}>
-            <div className="flex flex-col gap-2">
-              <p className="t-body font-semibold">{s.when}</p>
-              <h2 id={`step-${i}`} className="t-head">
-                {s.title}
-              </h2>
-            </div>
-            <p className="t-body max-w-[60ch]">{s.text}</p>
+            <h2 id={`step-${i}`} className="t-head">
+              {s.title}
+            </h2>
+            <p className="t-body max-w-[60ch]">
+              <strong>{s.when}.</strong> {s.text}
+            </p>
           </MotionIn>
           {s.ui && (
             <MotionIn delay={0.06} className="flex items-center justify-center bg-fog p-6 md:col-span-5">

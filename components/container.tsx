@@ -15,7 +15,7 @@ export function Container({
   return (
     <Tag
       className={cn(
-        "mx-auto w-full px-3 md:px-4",
+        "mx-auto w-full px-4",
         width === "wide" ? "max-w-none" : "max-w-[760px]",
         className,
       )}

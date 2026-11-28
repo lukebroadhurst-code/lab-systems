@@ -32,7 +32,7 @@ export function Reply() {
   return (
     <div data-ui className="ui-card">
       <div className="ui-bar">
-        <span>Reply · Avon Fit-Out</span>
+        <span>Reply from Avon Fit-Out</span>
         <span>09:42</span>
       </div>
       <div className="ui-mail">

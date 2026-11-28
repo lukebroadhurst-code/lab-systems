@@ -16,15 +16,16 @@ const credits = [
 
 export function Footer() {
   return (
-    <footer className="mt-28 bg-ink px-3 pb-6 pt-3 text-paper md:mt-40 md:px-4">
+    <footer className="mt-28 bg-ink px-4 pb-6 pt-4 text-paper md:mt-40">
       {/* The mark, built large: four tiles, one taken */}
-      <div className="grid grid-cols-12 items-end gap-2" aria-hidden>
-        <div className="col-span-3 aspect-square bg-paper" />
-        <div className="col-span-3 aspect-square bg-accent" />
-        <p className="col-span-6 t-display pb-2 lowercase text-paper">lab systems</p>
-        <div className="col-span-3 aspect-square bg-paper" />
-        <div className="col-span-3 aspect-square bg-paper" />
-        <div className="col-span-6" />
+      <div className="flex items-end gap-4 md:gap-8" aria-hidden>
+        <div className="grid shrink-0 grid-cols-2 gap-2">
+          <span className="block size-[clamp(3.5rem,9vw,8rem)] bg-paper" />
+          <span className="block size-[clamp(3.5rem,9vw,8rem)] bg-accent" />
+          <span className="block size-[clamp(3.5rem,9vw,8rem)] bg-paper" />
+          <span className="block size-[clamp(3.5rem,9vw,8rem)] bg-paper" />
+        </div>
+        <p className="t-display -mb-2 lowercase text-paper">lab systems</p>
       </div>
 
       <div className="mt-14 grid grid-cols-1 gap-10 md:grid-cols-12">

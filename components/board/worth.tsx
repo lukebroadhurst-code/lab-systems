@@ -39,7 +39,7 @@ export function Worth() {
           />
         </div>
       </div>
-      <output htmlFor={id} aria-live="polite" className="t-body block">
+      <output htmlFor={id} aria-live="polite" className="t-lead block">
         {value > 0 ? (
           <>
             At £{value.toLocaleString("en-GB")}, one new client{" "}

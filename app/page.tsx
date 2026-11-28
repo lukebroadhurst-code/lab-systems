@@ -12,7 +12,7 @@ const stages = [
   {
     name: "Built",
     when: "Weeks 1 to 6",
-    text: "I find the 300 to 500 people you should be talking to, set up your CRM, and write the emails, LinkedIn messages and call scripts in the way you actually talk.",
+    text: "I find the 300 to 500 people you should be talking to and set up your CRM around how you actually sell. Then I write everything that goes out, after listening to how you talk to customers.",
     ui: <CallList />,
     height: "md:h-[30rem]",
     span: "md:col-span-3",
@@ -21,7 +21,7 @@ const stages = [
   {
     name: "Launched",
     when: "Weeks 7 to 10",
-    text: "We switch it on together. I read every reply and sit in on calls with you, and we change whatever isn't landing while it's live.",
+    text: "We switch it on together. For four weeks I read every reply and sit in on calls with you, and if something isn't landing we change it there and then.",
     ui: <Reply />,
     height: "md:h-[36rem]",
     span: "md:col-span-4",
@@ -30,7 +30,7 @@ const stages = [
   {
     name: "Handed over",
     when: "Weeks 11 and 12",
-    text: "Your person runs it on their own for two weeks while I keep an eye on it, and you keep a written guide and a recorded walkthrough.",
+    text: "Your person runs it on their own for the last fortnight. I keep an eye on it from a distance, and they keep a written guide and a recorded walkthrough for when I'm gone.",
     ui: <Handover />,
     height: "md:h-[42rem]",
     span: "md:col-span-5",
@@ -65,11 +65,11 @@ const faqs = [
   },
   {
     q: "Why only one client at a time?",
-    a: "Because I build every one myself, and taking on two at once would mean one of you gets half my attention. At this price that wouldn't be fair on either of you.",
+    a: "I build every one myself, and if I took on two at once one of you would get half my attention. At this price that wouldn't be fair on either of you.",
   },
   {
     q: "Who actually does the work?",
-    a: "I do. I'm Luke Broadhurst, and the person you meet on the first call is the person who builds your list, writes your scripts and sits in on your calls.",
+    a: "Me, Luke Broadhurst. The person you meet on the first call is the one who builds your list and sits in on your calls, and nobody else gets handed your account.",
   },
   {
     q: "What will the software cost me?",
@@ -77,32 +77,32 @@ const faqs = [
   },
   {
     q: "Do I need someone to run it afterwards?",
-    a: "Yes. If there's nobody on your side to pick it up, it stops when I leave, so I'll tell you on the first call if that's where you are.",
+    a: "You do. If there's nobody on your side to pick it up, it stops when I leave, and I'd rather tell you that on the first call than take your money.",
   },
   {
     q: "Which firms is it right for?",
-    a: "Firms of 10 to 50 people that sell to other businesses, where a new client is worth £20,000 or more and the owner still brings in most of the work. I don't take on firms that compete with Rooost.",
+    a: "Firms of 10 to 50 people that sell to other businesses, where a new client is worth £20,000 or more and the owner still brings in most of the work. I won't take on a firm that competes with the business I work in day to day.",
   },
   {
     q: "Can you work with the CRM we already have?",
-    a: "Usually, yes. If you already use one I'll build inside it where I can, and if you don't I'll set one up with you.",
+    a: "If you already use one I'll build inside it where I can, and if you don't, I'll set one up with you during the first week.",
   },
 ];
 
 export default function HomePage() {
   return (
-    <div className="px-3 pb-3 md:px-4">
+    <div className="px-4 pb-4">
       {/* First screen: the board */}
-      <section className="grid grid-cols-1 gap-2 md:grid-cols-12" aria-labelledby="hero-title">
-        <MotionIn className="tile flex flex-col justify-between gap-10 bg-ink text-paper md:col-span-7 md:row-span-2 md:min-h-[38rem]">
-          <h1 id="hero-title" className="t-display max-w-[12ch]">
-            We build the way you win clients
+      <section className="grid grid-cols-1 gap-2 md:grid-cols-2 lg:grid-cols-12" aria-labelledby="hero-title">
+        <MotionIn className="tile flex flex-col justify-between gap-10 bg-ink text-paper md:col-span-2 lg:col-span-7 lg:row-span-2 lg:min-h-[38rem]">
+          <h1 id="hero-title" className="t-display max-w-[15ch]">
+            We build how you win clients
           </h1>
           <div className="flex flex-col gap-6">
             <p className="t-lead max-w-[38ch]">
-              For UK firms of 10 to 50 people who sell to other businesses. I set up your
-              list, your CRM, your emails and your calling, run the first campaign alongside
-              you, and then hand the lot to someone on your team.
+              For UK firms of 10 to 50 people who sell to other businesses. I build the
+              system that finds your next clients and run the first campaign alongside you,
+              then hand it to someone on your team so it keeps going after I&rsquo;ve left.
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
               <Button href="/contact" size="lg">
@@ -115,31 +115,31 @@ export default function HomePage() {
           </div>
         </MotionIn>
 
-        <MotionIn delay={0.06} className="tile flex flex-col justify-between gap-6 bg-accent md:col-span-5">
+        <MotionIn delay={0.06} className="tile flex flex-col justify-between gap-6 bg-accent md:order-last md:col-span-2 lg:order-none lg:col-span-5">
           <h2 className="t-head">25 of 32</h2>
-          <div className="grid grid-cols-8 gap-1.5" role="img" aria-label="32 squares, 25 filled: 25 of the 32 deals Rooost won in 2026">
+          <div className="grid grid-cols-8 gap-1.5" role="img" aria-label="32 squares, 25 filled: 25 of the 32 deals won in 2026">
             {won.map((w, i) => (
-              <span key={i} className={w ? "aspect-square bg-ink" : "aspect-square bg-ink/15"} />
+              <span key={i} className={w ? "won aspect-square bg-ink" : "aspect-square bg-ink/15"} style={w ? { animationDelay: `${300 + i * 45}ms` } : undefined} />
             ))}
           </div>
           <p className="t-body max-w-[42ch]">
-            That&rsquo;s how many of the deals Rooost won in 2026 came through the sales system I
-            built for them.
+            Of the 32 deals won this year at the firm where I built and run the sales
+            system, 25 came through it. I can show you the system on a call.
           </p>
         </MotionIn>
 
-        <MotionIn delay={0.1} className="relative min-h-[16rem] overflow-hidden bg-fog md:col-span-2">
+        <MotionIn delay={0.1} className="relative min-h-[16rem] overflow-hidden bg-fog lg:col-span-2">
           <Image
             src={`${base}/img/switchboard.jpg`}
             alt="Telephone operators at a switchboard in 1945"
             fill
-            sizes="(min-width: 768px) 17vw, 100vw"
+            sizes="(min-width: 1024px) 17vw, 50vw"
             className="photo object-cover object-[30%_40%]"
             priority
           />
         </MotionIn>
 
-        <MotionIn delay={0.14} className="tile flex flex-col justify-between gap-4 bg-fog md:col-span-3">
+        <MotionIn delay={0.14} className="tile flex flex-col justify-between gap-4 bg-fog lg:col-span-3">
           <h2 className="t-head">From £4,500</h2>
           <p className="t-body">
             Build only is £4,500. Build and launch is £10,000, and that includes running the
@@ -150,9 +150,6 @@ export default function HomePage() {
 
       {/* The live thing and the list */}
       <section className="mt-2 grid grid-cols-1 gap-2 md:grid-cols-12" aria-label="What a client is worth">
-        <MotionIn className="tile bg-paper md:col-span-5 md:min-h-[26rem]">
-          <Worth />
-        </MotionIn>
         <MotionIn delay={0.06} className="relative min-h-[18rem] overflow-hidden md:col-span-3">
           <Image
             src={`${base}/img/card-catalogue.jpg`}
@@ -162,12 +159,15 @@ export default function HomePage() {
             className="photo object-cover"
           />
         </MotionIn>
+        <MotionIn className="tile bg-fog md:col-span-5 md:min-h-[26rem]">
+          <Worth />
+        </MotionIn>
         <MotionIn delay={0.1} className="tile flex flex-col gap-6 bg-fog md:col-span-4">
           <h2 className="t-head">What you get</h2>
           <ul className="t-body flex list-disc flex-col gap-3 pl-5 marker:text-ink">
             <li>A checked list of the 300 to 500 people most likely to buy from you.</li>
             <li>Your CRM set up with the stages you sell through, so every reply and call lands in one place.</li>
-            <li>Emails, LinkedIn messages and call scripts written in your voice.</li>
+            <li>Every email, LinkedIn message and call script written to sound like you.</li>
             <li>A daily call list, so whoever picks up the phone knows who to ring and why.</li>
             <li>A written running guide and a recorded walkthrough to keep.</li>
           </ul>
@@ -201,44 +201,37 @@ export default function HomePage() {
 
       {/* Proof */}
       <section className="mt-28 grid grid-cols-1 gap-2 md:mt-40 md:grid-cols-12" aria-labelledby="work-title">
-        <MotionIn className="tile flex min-h-[18rem] flex-col justify-between gap-6 bg-accent md:col-span-6">
+        <MotionIn className="flex flex-col justify-end gap-6 py-6 md:col-span-5 md:pr-10">
           <h2 id="work-title" className="t-head max-w-[14ch]">
-            Built for firms you can ring
+            Two systems running now
           </h2>
-          <p className="t-body max-w-[48ch]">
-            Every system below was built by me and is still running. Ask any of them what it
-            was like.
+          <p className="t-body max-w-[46ch]">
+            I&rsquo;d rather show you one working than describe it, so the first call usually
+            ends with me sharing my screen.
           </p>
         </MotionIn>
-        <MotionIn delay={0.06} className="tile flex flex-col justify-between gap-4 bg-fog md:col-span-6">
-          <h3 className="t-head">Rooost</h3>
-          <p className="t-body max-w-[52ch]">
-            Workforce accommodation for construction firms. The system runs their email,
-            LinkedIn and paid search, and the call lists their calling team works from, and it&rsquo;s
-            behind 25 of the 32 deals they won in 2026.
+        <MotionIn className="tile flex flex-col justify-between gap-4 bg-fog md:col-span-4">
+          <h3 className="t-head">My day job</h3>
+          <p className="t-body">
+            At the B2B firm where I work, I built the email, LinkedIn and paid search and the
+            call lists the calling team works from. It&rsquo;s behind 25 of the 32 deals they&rsquo;ve
+            won in 2026.
           </p>
         </MotionIn>
-        <MotionIn delay={0.1} className="tile flex flex-col justify-between gap-4 bg-fog md:col-span-4">
+        <MotionIn className="tile flex flex-col justify-between gap-4 bg-fog md:col-span-3">
           <h3 className="t-head">Matresa</h3>
           <p className="t-body">
-            A maternal health platform selling to HR teams at large employers. I built their
+            A maternal health platform selling to HR teams at big employers. I built their
             outbound and the plan for winning their first paying customers.
           </p>
         </MotionIn>
-        <MotionIn delay={0.14} className="tile flex flex-col justify-between gap-4 bg-fog md:col-span-4">
-          <h3 className="t-head">Ideal Edge</h3>
-          <p className="t-body">
-            People-performance software from Leamington Spa. I built their outbound and the
-            pricing for their founding customers.
-          </p>
-        </MotionIn>
-        <MotionIn delay={0.18} className="relative min-h-[16rem] overflow-hidden md:col-span-4">
+        <MotionIn className="relative min-h-[16rem] overflow-hidden md:col-span-12 md:min-h-[24rem]">
           <Image
             src={`${base}/img/leamington-parade.jpg`}
             alt="The Parade in Royal Leamington Spa"
             fill
-            sizes="(min-width: 768px) 33vw, 100vw"
-            className="photo object-cover"
+            sizes="100vw"
+            className="photo object-cover object-[50%_60%]"
           />
           <p className="absolute bottom-0 left-0 bg-ink px-4 py-2 t-small text-paper">
             Based in Leamington Spa
@@ -250,7 +243,7 @@ export default function HomePage() {
       <section id="pricing" className="mt-28 scroll-mt-24 md:mt-40" aria-labelledby="pricing-title">
         <MotionIn>
           <h2 id="pricing-title" className="t-head mb-8">
-            Three fixed prices
+            What it costs
           </h2>
         </MotionIn>
 
@@ -267,8 +260,8 @@ export default function HomePage() {
                     scope="col"
                     className={`p-5 align-top ${p.pick ? "bg-accent" : ""}`}
                   >
-                    <span className="block t-head">{p.name}</span>
-                    <span className="mt-2 block t-head font-normal">{p.price}</span>
+                    <span className="block t-lead font-semibold">{p.name}</span>
+                    <span className="mt-2 block t-head">{p.price}</span>
                   </th>
                 ))}
               </tr>
@@ -306,10 +299,8 @@ export default function HomePage() {
         <div className="flex flex-col gap-2 md:hidden">
           {plans.map((p, j) => (
             <div key={p.name} className={`tile flex flex-col gap-4 ${p.pick ? "bg-accent" : "bg-fog"}`}>
-              <h3 className="t-head">
-                {p.name}
-                <span className="mt-1 block font-normal">{p.price}</span>
-              </h3>
+              <h3 className="t-lead font-semibold">{p.name}</h3>
+              <p className="t-head -mt-2">{p.price}</p>
               <dl className="flex flex-col gap-3">
                 {rows.map((r) => (
                   <div key={r[0]}>
@@ -325,10 +316,25 @@ export default function HomePage() {
           ))}
         </div>
 
-        <p className="mt-6 t-body max-w-[60ch]">
-          Software and data are bought in your name and billed to you directly. There&rsquo;s no
-          retainer, and nothing carries on after handover unless you ask for it.
-        </p>
+        <div className="mt-2 grid grid-cols-1 gap-2 md:grid-cols-12">
+          <div className="tile flex flex-col justify-between gap-6 bg-ink text-paper md:col-span-7">
+            <div className="flex flex-col gap-3">
+              <h3 className="t-lead font-semibold">Just need a hand with one thing?</h3>
+              <p className="t-head">Power hour, £195</p>
+            </div>
+            <p className="t-body max-w-[52ch]">
+              An hour with me on whatever&rsquo;s stuck in your sales, whether that&rsquo;s a CRM
+              nobody trusts or emails that never get a reply. Book one, or book a few.
+            </p>
+            <div>
+              <Button href="/contact">Book a power hour</Button>
+            </div>
+          </div>
+          <p className="t-body flex items-end py-6 md:col-span-5 md:px-7">
+            Software and data are bought in your name and billed to you directly. There&rsquo;s
+            no retainer, and nothing carries on after handover unless you ask for it.
+          </p>
+        </div>
       </section>
 
       {/* FAQ */}
