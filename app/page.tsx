@@ -124,7 +124,7 @@ export default function HomePage() {
           </div>
           <p className="t-body max-w-[42ch]">
             Of the 32 deals won this year at the firm where I built and run the sales
-            system, 25 came through it. I can show you the system on a call.
+            system, 25 came through it.
           </p>
         </MotionIn>
 

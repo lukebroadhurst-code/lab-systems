@@ -20,7 +20,7 @@ const points = [
   },
   {
     title: "I've run a firm like yours",
-    text: "For four years I ran LeadIn Success, my own business, finding clients for other firms. I know what it's like when the owner is the one bringing in the work, because I was that owner.",
+    text: "For four years I ran LeadIn Success, my own business, finding clients for other firms, so I've been the owner who brings in every bit of work and then has to do it as well.",
     bg: "bg-fog",
     span: "lg:col-span-5",
   },
@@ -38,13 +38,13 @@ const points = [
   },
   {
     title: "I use AI where it saves time, and nowhere else",
-    text: "In 2025 I spent eight months helping in-house marketing teams work out where AI helps and where it makes things worse. On your build it does the research and the list cleaning, and I write the words, because buyers can tell.",
+    text: "In 2025 I spent eight months helping in-house marketing teams work out where AI helps and where it makes things worse. On your build it does the research and the list cleaning, and I write the words myself.",
     bg: "bg-ink text-paper",
     span: "lg:col-span-7",
   },
   {
     title: "It's working right now",
-    text: "The sales system I built at the B2B firm where I work today is behind 25 of the 32 deals they've won in 2026. I can show it to you on a call.",
+    text: "The sales system I built at the B2B firm where I work today is behind 25 of the 32 deals they've won in 2026.",
     bg: "bg-accent",
     span: "lg:col-span-5",
   },

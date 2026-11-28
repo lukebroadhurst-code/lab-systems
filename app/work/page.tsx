@@ -53,7 +53,7 @@ export default function WorkPage() {
             </div>
             <p className="t-lead max-w-[44ch]">
               One runs at the firm I work for, and the other I built for a health start-up
-              that sells to big employers. You can see both on a call.
+              that sells to big employers.
             </p>
           </div>
         </MotionIn>
