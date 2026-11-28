@@ -49,7 +49,7 @@ const bring = [
 
 export default function ApproachPage() {
   return (
-    <div className="flex flex-col gap-2 px-4 pb-4">
+    <div className="flex flex-col gap-2 mx-auto w-full max-w-[1280px] px-5 pb-4 md:px-8 lg:px-12">
       <section className="grid grid-cols-1 gap-2 lg:grid-cols-12">
       <MotionIn className="flex py-8 lg:pr-12 min-h-[24rem] flex-col justify-between gap-8 lg:col-span-8">
         <h1 className="t-display max-w-[14ch]">A build, week by week</h1>

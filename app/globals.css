@@ -92,7 +92,7 @@
 
 /* Type steps from the brand sheet: five sizes, no more */
 @layer components {
-  .t-display { font-family: var(--font-serif); font-weight: 700; font-size: clamp(3rem, 1.2rem + 6vw, 7rem); line-height: 0.9; letter-spacing: -0.045em; }
+  .t-display { font-family: var(--font-serif); font-weight: 700; font-size: clamp(3rem, 1.2rem + 6vw, 6.5rem); line-height: 0.9; letter-spacing: -0.045em; }
   .t-head { font-family: var(--font-serif); font-weight: 700; font-size: clamp(2rem, 1.3rem + 3.2vw, 4rem); line-height: 0.92; letter-spacing: -0.04em; }
   .t-lead { font-size: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem); line-height: 1.35; }
   .t-body { font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem); line-height: 1.5; }

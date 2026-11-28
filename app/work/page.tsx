@@ -43,7 +43,7 @@ const cases = [
 
 export default function WorkPage() {
   return (
-    <div className="flex flex-col gap-2 px-4 pb-4">
+    <div className="flex flex-col gap-2 mx-auto w-full max-w-[1280px] px-5 pb-4 md:px-8 lg:px-12">
       <section className="grid grid-cols-1 gap-2 md:grid-cols-12">
         <MotionIn className="flex py-8 lg:pr-12 min-h-[24rem] flex-col justify-between gap-8 md:col-span-8">
           <h1 className="t-display max-w-[12ch]">Work that&rsquo;s running</h1>

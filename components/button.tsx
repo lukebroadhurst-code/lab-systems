@@ -27,8 +27,8 @@ const base =
   "inline-flex items-center justify-center gap-2 font-sans font-semibold leading-none transition-colors duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] focus-visible:outline-2 focus-visible:outline-offset-2";
 
 const sizes: Record<Size, string> = {
-  md: "h-11 px-5 text-[0.95rem]",
-  lg: "h-12 px-6 text-[1rem]",
+  md: "h-12 px-6 text-[1rem]",
+  lg: "h-14 px-8 text-[1.0625rem]",
 };
 
 const variants: Record<Variant, string> = {

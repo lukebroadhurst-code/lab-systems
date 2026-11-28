@@ -17,7 +17,8 @@ const credits = [
 
 export function Footer() {
   return (
-    <footer className="mt-16 bg-ink px-4 pb-6 pt-4 text-paper md:mt-24">
+    <footer className="mt-16 bg-ink pb-6 pt-4 text-paper md:mt-24">
+      <div className="mx-auto w-full max-w-[1280px] px-5 md:px-8 lg:px-12">
       <div className="pt-8">
         <Wordmark size="lg" tone="paper" />
       </div>
@@ -55,6 +56,7 @@ export function Footer() {
             </span>
           ))}
         </p>
+      </div>
       </div>
     </footer>
   );

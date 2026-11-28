@@ -20,7 +20,9 @@ export const metadata: Metadata = {
       "A working way to win new clients for UK B2B firms: built in your CRM, run with you for the first campaign, then handed to your own person. 12 weeks, fixed fee, one client at a time.",
     type: "website",
     locale: "en_GB",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "LAB Systems: I build how you win clients" }],
   },
+  twitter: { card: "summary_large_image", images: ["/og.png"] },
 };
 
 export default function RootLayout({

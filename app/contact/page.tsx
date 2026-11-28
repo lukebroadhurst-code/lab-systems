@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { MotionIn } from "@/components/motion-in";
 import { Button } from "@/components/button";
 import { ContactForm } from "@/components/contact-form";
 
-const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
   title: "Book a call",
@@ -13,8 +11,8 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="grid grid-cols-1 gap-2 px-4 pb-4 lg:grid-cols-12">
-      <MotionIn className="flex py-8 lg:pr-12 flex-col justify-between gap-8 lg:col-span-5 lg:min-h-[34rem]">
+    <div className="grid grid-cols-1 gap-2 mx-auto w-full max-w-[1280px] px-5 pb-4 md:px-8 lg:px-12 lg:grid-cols-12">
+      <MotionIn className="flex py-8 lg:pr-12 flex-col justify-between gap-8 lg:col-span-7 lg:min-h-[34rem]">
         <h1 className="t-display max-w-[11ch]">Book a 30-minute call</h1>
         <div className="t-body flex flex-col gap-4">
           <div>
@@ -37,18 +35,17 @@ export default function ContactPage() {
           </p>
         </div>
       </MotionIn>
-      <MotionIn delay={0.06} className="tile bg-fog lg:col-span-5">
-        <h2 className="t-head mb-6">Or leave a note</h2>
+      <MotionIn delay={0.06} className="tile flex flex-col gap-8 bg-fog lg:col-span-5">
+        <div className="flex flex-col gap-3">
+          <h2 className="t-lead font-semibold">What happens on the call</h2>
+          <p className="t-body">
+            We talk about who you sell to, what a new client is worth to you and how work
+            comes in at the moment. If a build would pay for itself I&rsquo;ll say which one
+            and why, and if it wouldn&rsquo;t, I&rsquo;ll tell you that instead.
+          </p>
+        </div>
+        <h2 className="t-lead font-semibold">Or leave a note</h2>
         <ContactForm />
-      </MotionIn>
-      <MotionIn delay={0.1} className="relative min-h-[16rem] overflow-hidden lg:col-span-2">
-        <Image
-          src={`${base}/img/switchboard.jpg`}
-          alt="Telephone operators at a switchboard in 1945"
-          fill
-          sizes="(min-width: 768px) 17vw, 100vw"
-          className="photo object-cover object-[30%_40%]"
-        />
       </MotionIn>
     </div>
   );

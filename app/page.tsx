@@ -25,7 +25,7 @@ const stages = [
     ui: <Reply />,
     height: "md:h-[36rem]",
     span: "md:col-span-4",
-    bg: "bg-accent",
+    bg: "bg-fog",
   },
   {
     name: "Handed over",
@@ -91,12 +91,12 @@ const faqs = [
 
 export default function HomePage() {
   return (
-    <div className="px-4 pb-4">
+    <div className="mx-auto w-full max-w-[1280px] px-5 pb-4 md:px-8 lg:px-12">
       {/* First screen: one message, one picture */}
       <section className="grid grid-cols-1 gap-2 lg:grid-cols-12" aria-labelledby="hero-title">
         <div className="flex flex-col justify-between gap-12 py-8 lg:col-span-7 lg:min-h-[40rem] lg:py-12 lg:pr-16">
-          <h1 id="hero-title" className="t-display max-w-[13ch]">
-            We build how you win clients
+          <h1 id="hero-title" className="t-display max-w-[15ch]">
+            I build how you win clients
           </h1>
           <div className="flex flex-col gap-8">
             <p className="t-lead max-w-[36ch]">
@@ -114,26 +114,33 @@ export default function HomePage() {
             </div>
           </div>
         </div>
-        <div className="relative min-h-[18rem] overflow-hidden lg:col-span-5">
+        <figure className="relative min-h-[26rem] overflow-hidden lg:col-span-5">
           <Image
-            src={`${base}/img/switchboard.jpg`}
-            alt="Telephone operators at a switchboard in 1945"
+            src={`${base}/img/luke-broadhurst.jpg`}
+            alt="Luke Broadhurst"
             fill
-            sizes="(min-width: 1024px) 42vw, 100vw"
-            className="photo object-cover object-[30%_35%]"
+            sizes="(min-width: 1024px) 40vw, 100vw"
+            className="object-cover object-[50%_42%]"
             priority
           />
-        </div>
+          <figcaption className="absolute left-0 top-0 bg-ink px-4 py-2 t-small text-paper">
+            Luke Broadhurst, who does the work
+          </figcaption>
+        </figure>
       </section>
 
       {/* Proof, on its own */}
-      <section className="mt-2 grid grid-cols-1 items-center gap-10 bg-accent px-6 py-12 lg:grid-cols-12 lg:px-12 lg:py-16" aria-labelledby="proof-title">
+      <section className="mt-4 grid grid-cols-1 items-center gap-10 bg-accent px-6 py-12 lg:grid-cols-12 lg:px-12 lg:py-16" aria-labelledby="proof-title">
         <div className="flex flex-col gap-4 lg:col-span-5">
           <h2 id="proof-title" className="t-head">
             25 of 32
           </h2>
           <p className="t-lead max-w-[30ch]">
             deals won this year at the firm where I built the sales system came through it.
+          </p>
+          <p className="t-body max-w-[44ch]">
+            Each of the 25 started with an email, a LinkedIn message, an ad or a call that the
+            system set up.
           </p>
         </div>
         <div
@@ -177,7 +184,7 @@ export default function HomePage() {
       </section>
 
       {/* What you get, and what a client is worth */}
-      <section className="mt-32 grid grid-cols-1 gap-12 md:mt-48 lg:grid-cols-12 lg:gap-2" aria-labelledby="get-title">
+      <section className="mt-24 grid grid-cols-1 gap-12 md:mt-32 lg:grid-cols-12 lg:gap-2" aria-labelledby="get-title">
         <div className="flex flex-col gap-8 lg:col-span-6 lg:pr-16">
           <h2 id="get-title" className="t-head">
             What you get
@@ -230,7 +237,7 @@ export default function HomePage() {
       </section>
 
       {/* Pricing */}
-      <section id="pricing" className="mt-32 scroll-mt-24 md:mt-48" aria-labelledby="pricing-title">
+      <section id="pricing" className="mt-24 scroll-mt-24 md:mt-32" aria-labelledby="pricing-title">
         <MotionIn>
           <h2 id="pricing-title" className="t-head mb-8">
             What it costs
@@ -351,7 +358,7 @@ export default function HomePage() {
       </section>
 
       {/* Close */}
-      <section className="mt-32 flex flex-col gap-8 bg-accent px-6 py-14 md:mt-48 lg:flex-row lg:items-end lg:justify-between lg:px-12 lg:py-20" aria-labelledby="cta-title">
+      <section className="mt-24 flex flex-col gap-8 bg-fog px-6 py-14 md:mt-32 lg:flex-row lg:items-end lg:justify-between lg:px-12 lg:py-20" aria-labelledby="cta-title">
         <div className="flex flex-col gap-4">
           <h2 id="cta-title" className="t-head max-w-[18ch]">
             Start with a 30-minute call
@@ -362,7 +369,7 @@ export default function HomePage() {
           </p>
         </div>
         <div>
-          <Button href="/contact" variant="dark" size="lg">
+          <Button href="/contact" size="lg">
             Book a 30-minute call
           </Button>
         </div>

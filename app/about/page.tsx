@@ -52,7 +52,7 @@ const points = [
 
 export default function AboutPage() {
   return (
-    <div className="grid grid-cols-1 gap-2 px-4 pb-4 lg:grid-cols-12">
+    <div className="grid grid-cols-1 gap-2 mx-auto w-full max-w-[1280px] px-5 pb-4 md:px-8 lg:px-12 lg:grid-cols-12">
       <MotionIn className="flex py-8 lg:pr-12 min-h-[30rem] flex-col justify-between gap-10 lg:col-span-7">
         <h1 className="t-display max-w-[11ch]">One person, one client</h1>
         <div className="flex flex-col gap-6">
