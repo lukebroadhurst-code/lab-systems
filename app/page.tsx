@@ -93,8 +93,8 @@ export default function HomePage() {
   return (
     <div className="px-4 pb-4">
       {/* First screen: one message, one picture */}
-      <section className="grid grid-cols-1 gap-2 bg-ink text-paper lg:grid-cols-12" aria-labelledby="hero-title">
-        <div className="tile flex flex-col justify-between gap-12 lg:col-span-7 lg:min-h-[40rem] lg:p-12">
+      <section className="grid grid-cols-1 gap-2 lg:grid-cols-12" aria-labelledby="hero-title">
+        <div className="flex flex-col justify-between gap-12 py-8 lg:col-span-7 lg:min-h-[40rem] lg:py-12 lg:pr-16">
           <h1 id="hero-title" className="t-display max-w-[13ch]">
             We build how you win clients
           </h1>
@@ -200,7 +200,7 @@ export default function HomePage() {
       </section>
 
       {/* Proof in more detail */}
-      <section className="mt-32 md:mt-48" aria-labelledby="work-title">
+      <section className="mt-32 bg-ink px-6 py-14 text-paper md:mt-48 lg:px-12 lg:py-20" aria-labelledby="work-title">
         <div className="mb-10 flex flex-col gap-4">
           <h2 id="work-title" className="t-head">
             Two systems running now
@@ -211,7 +211,7 @@ export default function HomePage() {
           </p>
         </div>
         <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
-          <div className="tile flex flex-col gap-4 bg-fog lg:p-12">
+          <div className="tile flex flex-col gap-4 bg-white/10 lg:p-12">
             <h3 className="t-lead font-semibold">My day job</h3>
             <p className="t-body max-w-[52ch]">
               At the B2B firm where I work, I built the email, LinkedIn and paid search and the
@@ -219,7 +219,7 @@ export default function HomePage() {
               they&rsquo;ve won in 2026.
             </p>
           </div>
-          <div className="tile flex flex-col gap-4 bg-fog lg:p-12">
+          <div className="tile flex flex-col gap-4 bg-white/10 lg:p-12">
             <h3 className="t-lead font-semibold">Matresa</h3>
             <p className="t-body max-w-[52ch]">
               A maternal health platform selling to HR teams at big employers. I built their

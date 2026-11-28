@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <div className="grid grid-cols-1 gap-2 px-4 pb-4 lg:grid-cols-12">
-      <MotionIn className="tile flex flex-col justify-between gap-8 bg-ink text-paper lg:col-span-5 lg:min-h-[34rem]">
+      <MotionIn className="flex py-8 lg:pr-12 flex-col justify-between gap-8 lg:col-span-5 lg:min-h-[34rem]">
         <h1 className="t-display max-w-[11ch]">Book a 30-minute call</h1>
         <div className="t-body flex flex-col gap-4">
           <div>

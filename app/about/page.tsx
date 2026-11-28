@@ -53,7 +53,7 @@ const points = [
 export default function AboutPage() {
   return (
     <div className="grid grid-cols-1 gap-2 px-4 pb-4 lg:grid-cols-12">
-      <MotionIn className="tile flex min-h-[30rem] flex-col justify-between gap-10 bg-ink text-paper lg:col-span-7">
+      <MotionIn className="flex py-8 lg:pr-12 min-h-[30rem] flex-col justify-between gap-10 lg:col-span-7">
         <h1 className="t-display max-w-[11ch]">One person, one client</h1>
         <div className="flex flex-col gap-6">
           <div>
@@ -78,7 +78,7 @@ export default function AboutPage() {
         />
       </MotionIn>
 
-      <section className="mt-24 grid grid-cols-1 gap-x-16 gap-y-14 px-0 lg:col-span-12 lg:grid-cols-2 lg:px-12" aria-label="What my background gives you">
+      <section className="mt-24 grid grid-cols-1 gap-x-16 gap-y-14 lg:col-span-12 lg:grid-cols-2" aria-label="What my background gives you">
         {points.map((p) => (
           <div key={p.title} className="flex flex-col gap-4">
             <h2 className="t-lead font-semibold">{p.title}</h2>

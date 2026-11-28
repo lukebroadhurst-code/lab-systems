@@ -51,7 +51,7 @@ export default function ApproachPage() {
   return (
     <div className="flex flex-col gap-2 px-4 pb-4">
       <section className="grid grid-cols-1 gap-2 lg:grid-cols-12">
-      <MotionIn className="tile flex min-h-[24rem] flex-col justify-between gap-8 bg-ink text-paper lg:col-span-8">
+      <MotionIn className="flex py-8 lg:pr-12 min-h-[24rem] flex-col justify-between gap-8 lg:col-span-8">
         <h1 className="t-display max-w-[14ch]">A build, week by week</h1>
         <div className="flex flex-col gap-6">
           <div>
@@ -77,7 +77,7 @@ export default function ApproachPage() {
 
       {steps.map((s, i) => (
         <section key={s.title} className="mt-10 grid grid-cols-1 gap-2 md:grid-cols-12" aria-labelledby={`step-${i}`}>
-          <MotionIn className={`flex flex-col justify-center gap-4 py-8 lg:px-12 ${s.ui ? "md:col-span-7" : "md:col-span-12"}`}>
+          <MotionIn className={`flex flex-col justify-center gap-4 py-8 lg:pr-12 ${s.ui ? "md:col-span-7" : "md:col-span-12"}`}>
             <h2 id={`step-${i}`} className="t-head max-w-[18ch]">
               {s.title}
             </h2>
