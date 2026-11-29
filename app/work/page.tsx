@@ -49,7 +49,7 @@ export default function WorkPage() {
           <h1 className="t-display max-w-[12ch]">Work that&rsquo;s running</h1>
           <div className="flex flex-col gap-6">
           <div>
-              <Button href="/contact" size="lg">Book a 30-minute call</Button>
+              <Button href="https://cal.com/labsystems/30min" size="lg">Book a 30-minute call</Button>
             </div>
             <p className="t-lead max-w-[44ch]">
               One runs at the firm I work for, and the other I built for a health start-up
@@ -95,7 +95,7 @@ export default function WorkPage() {
 
       <MotionIn className="tile flex flex-col items-start gap-6 bg-accent md:flex-row md:items-center md:justify-between">
         <h2 className="t-head max-w-[18ch]">Want yours built next?</h2>
-        <Button href="/contact" variant="dark" size="lg">
+        <Button href="https://cal.com/labsystems/30min" variant="dark" size="lg">
           Book a 30-minute call
         </Button>
       </MotionIn>

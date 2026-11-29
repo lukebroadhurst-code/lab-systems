@@ -57,7 +57,7 @@ export default function AboutPage() {
         <h1 className="t-display max-w-[11ch]">One person, one client</h1>
         <div className="flex flex-col gap-6">
           <div>
-            <Button href="/contact" size="lg">
+            <Button href="https://cal.com/labsystems/30min" size="lg">
               Book a 30-minute call
             </Button>
           </div>
@@ -120,7 +120,7 @@ export default function AboutPage() {
           judge it for yourself before you spend anything.
         </p>
         <div>
-          <Button href="/contact" variant="dark" size="lg">
+          <Button href="https://cal.com/labsystems/30min" variant="dark" size="lg">
             Book a 30-minute call
           </Button>
         </div>

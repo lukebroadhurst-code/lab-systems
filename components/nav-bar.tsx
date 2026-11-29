@@ -48,7 +48,7 @@ export function NavBar() {
               </li>
             ))}
           </ul>
-          <Button href="/contact" size="md">
+          <Button href="https://cal.com/labsystems/30min" size="md">
             Book a call
           </Button>
         </nav>
@@ -90,7 +90,7 @@ export function NavBar() {
                 {l.label}
               </Link>
             ))}
-            <Button href="/contact" size="md" className="mt-2 w-fit">
+            <Button href="https://cal.com/labsystems/30min" size="md" className="mt-2 w-fit">
               Book a call
             </Button>
           </Container>

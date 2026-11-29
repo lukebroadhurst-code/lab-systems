@@ -55,7 +55,7 @@ export default function ApproachPage() {
         <h1 className="t-display max-w-[14ch]">A build, week by week</h1>
         <div className="flex flex-col gap-6">
           <div>
-            <Button href="/contact" size="lg">Book a 30-minute call</Button>
+            <Button href="https://cal.com/labsystems/30min" size="lg">Book a 30-minute call</Button>
           </div>
           <p className="t-lead max-w-[48ch]">
             Build only stops at week 6 with everything set up and handed over. Build and launch
@@ -111,7 +111,7 @@ export default function ApproachPage() {
             check-up, we&rsquo;ll price that as a separate piece of work.
           </p>
           <div>
-            <Button href="/contact" variant="dark" size="lg">
+            <Button href="https://cal.com/labsystems/30min" variant="dark" size="lg">
               Book a 30-minute call
             </Button>
           </div>

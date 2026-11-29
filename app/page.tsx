@@ -105,7 +105,7 @@ export default function HomePage() {
               someone on your team so it keeps going after I&rsquo;ve left.
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Button href="/contact" size="lg">
+              <Button href="https://cal.com/labsystems/30min" size="lg">
                 Book a 30-minute call
               </Button>
               <a href="#pricing" className="t-body font-semibold underline decoration-accent decoration-2 underline-offset-[6px]">
@@ -324,7 +324,7 @@ export default function HomePage() {
               nobody trusts or emails that never get a reply. Book one, or book a few.
             </p>
             <div>
-              <Button href="/contact">Book a power hour</Button>
+              <Button href="https://cal.com/labsystems/power-hour">Book a power hour</Button>
             </div>
           </div>
           <p className="t-body flex items-end py-6 md:col-span-5 md:px-7">
@@ -369,7 +369,7 @@ export default function HomePage() {
           </p>
         </div>
         <div>
-          <Button href="/contact" size="lg">
+          <Button href="https://cal.com/labsystems/30min" size="lg">
             Book a 30-minute call
           </Button>
         </div>
