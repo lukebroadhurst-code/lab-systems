@@ -22,7 +22,7 @@ export default function ContactPage() {
             Tell me who you sell to and what a new client is worth, and I&rsquo;ll tell you
             straight whether a build will pay for itself. If you&rsquo;d rather have a £195 power
             hour on one problem,{" "}
-            <a href="https://cal.com/labsystems/power-hour" className="font-semibold underline decoration-accent decoration-2 underline-offset-[6px]">
+            <a href="https://cal.com/labsystems/power-hour" target="_blank" rel="noopener" className="font-semibold underline decoration-accent decoration-2 underline-offset-[6px]">
               book it here
             </a>
             .

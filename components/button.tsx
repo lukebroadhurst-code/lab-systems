@@ -48,7 +48,13 @@ export function Button(props: Props) {
   if ("href" in props && props.href) {
     const { href, variant: _v, size: _s, className: _c, children: _ch, ...rest } = props;
     return (
-      <Link href={href} className={classes} {...rest}>
+      <Link
+        href={href}
+        className={classes}
+        // Booking links go to Cal.com; open them in a new tab so the site stays open.
+        {...(/^https?:\/\//.test(href) ? { target: "_blank", rel: "noopener" } : {})}
+        {...rest}
+      >
         {children}
       </Link>
     );
